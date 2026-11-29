@@ -285,6 +285,17 @@ def ledger_caption(prs, today):
             f"Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>")
 
 
+def field_note_warnings(prs, readme):
+    m = re.search(r"<summary><b>Field notes.*?</details>", open(readme, encoding="utf-8").read(), re.S)
+    if not m:
+        return []
+    noted = {u.lower(): u for u in re.findall(r"\((https://github\.com/[^)\s]+/pull/\d+)\)", m.group(0))}
+    merged = {p["url"].lower(): p["url"] for p in prs if not practice(p["repository"]["nameWithOwner"])
+              and (p.get("merged") or gerrit_merged(p))}
+    return ([f"merged pull request has no field note: {merged[u]}" for u in sorted(merged.keys() - noted.keys())]
+            + [f"field note for a pull request that is not merged: {noted[u]}" for u in sorted(noted.keys() - merged.keys())])
+
+
 def write_block(readme, marker, block):
     s = open(readme, encoding="utf-8").read()
     if f"<!-- {marker}:START -->" not in s:
@@ -465,6 +476,8 @@ def main():
     today = dt.date.today().isoformat()
     wrote = write_block(readme, "UPSTREAM", ledger_md(prs, today, issues))
     write_block(readme, "UPSTREAM_CAPTION", ledger_caption(prs, today))
+    for w in field_note_warnings(prs, readme):
+        print(f"::warning title=Field notes::{w}")
     print(f"::notice title=Upstream ledger::{len(prs)} pull requests found, {upstream[0]} listed"
           f"{'' if wrote else ' (README has no UPSTREAM markers)'}")
 

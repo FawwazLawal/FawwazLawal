@@ -15,7 +15,7 @@ what we coding today
 <!-- STATS:START -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img src="./assets/stats.svg" width="100%" alt="System status, synced 2026-11-28: 9,610 contributions in the past year, 8,628 of them in private repositories, 33 upstream pull requests, 7 merged.">
+  <img src="./assets/stats.svg" width="100%" alt="System status, synced 2026-11-28: 9,612 contributions in the past year, 8,629 of them in private repositories, 33 upstream pull requests, 7 merged.">
 </picture>
 <!-- STATS:END -->
 
@@ -110,17 +110,15 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 <!-- UPSTREAM:END -->
 
 <details>
-<summary><b>Field notes: what each change does</b></summary>
+<summary><b>Field notes: what each merged change does</b></summary>
 
 - **impeccable** · [Add Arabic-script specifics to hardening reference](https://github.com/pbakaus/impeccable/pull/1084). Merged: the hardening guide now covers Arabic-script text: keep zero-width non-joiners, handle the Persian and Arabic forms of Yeh and Kaf, and format digits and calendars by locale.
 - **impeccable** · [audit: add RTL checks to Responsive Design dimension](https://github.com/pbakaus/impeccable/pull/1114). Merged: the audit's responsive score now includes right-to-left checks: on pages declared RTL, physical CSS such as `margin-left` becomes something to verify in the render, with the cases where it is still correct.
-- **Go** · [`cmd/go`: clarify test cache behavior for file metadata](https://github.com/golang/go/pull/82377). Documents that, for files a test opens, the test cache checks size and modification time, not content.
-- **XcodeGen** · [Warn on unrecognized keys in target dictionaries](https://github.com/yonaskolb/XcodeGen/pull/1660). Warns about a mistyped target key, such as `resources` for `sources`, instead of ignoring it.
-- **Coraza** · [Document skip/skipAfter limitations under multiphase evaluation](https://github.com/corazawaf/coraza/pull/1785). Documents how `skip`, `skipAfter` and `allow` can leave a variable uninspected in the firewall's multiphase mode.
-- **MISP** · [Return proper REST response from auth key pin endpoint](https://github.com/MISP/MISP/pull/11222). Makes the endpoint answer API callers with JSON instead of a browser flash message.
 - **OpenCTI** · [Fix SMTP configuration margin and empty value display](https://github.com/OpenCTI-Platform/opencti/pull/19110). Merged: an empty setting shows the platform's plain dash instead of a dash in a chip.
 - **OpenCTI** · [Align info icon tooltips in user creation form](https://github.com/OpenCTI-Platform/opencti/pull/19108). Merged: on the user creation form the info icons now sit level with their labels, 4px from the text; on the Confidences tab the icon now sits level with its label; in the user sidebar the icons, which sat flush against their text, are now 4px from it.
+- **OpenCTI** · [Align info icons in CSV and JSON mapper forms](https://github.com/OpenCTI-Platform/opencti/pull/19663). Merged: seven misplaced icons and gaps across the CSV and JSON mapper forms are fixed: each info icon lines up with the label or field it explains, the CSV separator options get room below their label, and each JSON attribute's settings icon is level with its JSON Path input.
 - **xrpl4j** · [Correct 2-byte variable-length decode formula in BinaryParser](https://github.com/XRPLF/xrpl4j/pull/858). Merged: the Java library's binary codec now decodes field lengths of 193 to 12,480 bytes correctly, which it had been reading 12,242 too low.
+- **OrcaSlicer** · [Stop macOS text replacement rewriting multiline settings fields](https://github.com/OrcaSlicer/OrcaSlicer/pull/17976). Merged: on a Mac with a system text replacement such as `<=` to `≤`, showing a multiline settings field no longer rewrites its text, so stock start G-code that uses `<=` still slices.
 
 </details>
 
@@ -171,7 +169,7 @@ Not yet shown: anyone using it but me.
 <code>SHOWN</code> <sub>screenshots ·</sub> <code>STATED</code> <sub>descriptions and figures, dated · source private</sub>
 
 <!-- ACTIVITY:START -->
-<code>GENERATED</code> 2026-11-28 from GitHub's API: **8,628 of my 9,610** contributions in the past year were in private repositories.
+<code>GENERATED</code> 2026-11-28 from GitHub's API: **8,629 of my 9,612** contributions in the past year were in private repositories.
 <!-- ACTIVITY:END -->
 
 <details>
