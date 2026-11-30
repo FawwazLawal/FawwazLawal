@@ -225,7 +225,6 @@ def build(out, jobs=14):
 LOOPS = [
     # num, title, subtitle, shot, start s, end s, band centre y
     ("01", "SELECTED WORK", "what I have built", "Shot 3.mp4", 0.0, 1.5, 300),
-    ("02", "RESTRICTED", "private repositories", "restricted.mp4", 5.0, 8.5, 280),
     ("03", "SYSTEMS", "how I engineer", "systems.mp4", 4.0, 7.5, 300),
     ("04", "TOOLKIT", "what I build with", "toolkit.mp4", 2.0, 6.0, 340),
     ("05", "EXIT", "end of transmission", "end.mp4", 2.0, 6.0, 320),

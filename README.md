@@ -1,5 +1,5 @@
 <!-- Tier 3, art-directed (docs/design/adr-readme-design-language.md). Bands come from gen/title_cards.py.
-The STATS, ACTIVITY, REPOS, UPSTREAM and UPSTREAM_CAPTION blocks are rewritten daily by gen/stats_cards.py: change the generator, not the block. -->
+The UPSTREAM and UPSTREAM_CAPTION blocks are rewritten daily by gen/stats_cards.py: change the generator, not the block. -->
 
 <a href="./assets/bands/film.webp" title="Play the uncut 15.7-second film">
 <picture>
@@ -12,22 +12,7 @@ The STATS, ACTIVITY, REPOS, UPSTREAM and UPSTREAM_CAPTION blocks are rewritten d
 
 what we coding today
 
-<!-- STATS:START -->
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img src="./assets/stats.svg" width="100%" alt="System status, synced 2026-11-29: 9,672 contributions in the past year, 8,684 of them in private repositories, 33 upstream pull requests, 7 merged.">
-</picture>
-<!-- STATS:END -->
-
-<a href="https://github.com/FawwazLawal/hellogitty"><code>PUBLIC</code> <b>FawwazLawal/hellogitty</b></a> · <sub>Go · SQLite · the local dashboard behind the ops log, one <code>go install</code> away</sub>
-
-<!-- REPOS:START -->
-<p align="center">
-<a href="https://github.com/FawwazLawal/hellogitty"><img src="./assets/repos/hellogitty.svg" width="49%" alt="hellogitty: GitHub repository health dashboard"></a>
-</p>
-<!-- REPOS:END -->
-
-<sub><code>PUBLIC</code> one click to check · <code>GENERATED</code> written daily from GitHub's API by a script in this repository, and dated · <code>SHOWN</code> a screenshot · <code>STATED</code> my word, dated where it changes</sub>
+<sub><code>PUBLIC</code> one click to check · <code>GENERATED</code> written daily from GitHub's API by a script in this repository, and dated · <code>STATED</code> my word, dated where it changes</sub>
 
 ### 00 · Ops log: my pull requests and issues in other people's projects
 
@@ -123,7 +108,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 </details>
 
 <!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2026-11-29 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 7 merged · 20 open · 6 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<sub><code>GENERATED</code> 2026-11-30 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 7 merged · 20 open · 6 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
 <!-- UPSTREAM_CAPTION:END -->
 
 ---
@@ -131,7 +116,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 <a href="https://github.com/FawwazLawal/hellogitty">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-01-hellogitty-still.webp">
-  <img src="./assets/bands/chapter-01-hellogitty.webp" width="100%" alt="Chapter 01 of 05, HelloGitty. She runs on through an archway of glyphs. Opens the HelloGitty repository.">
+  <img src="./assets/bands/chapter-01-hellogitty.webp" width="100%" alt="Chapter 01 of 04, HelloGitty. She runs on through an archway of glyphs. Opens the HelloGitty repository.">
 </picture>
 </a>
 
@@ -160,82 +145,11 @@ Not yet shown: anyone using it but me.
 ---
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-02-restricted-still.webp">
-  <img src="./assets/bands/chapter-02-restricted.webp" width="100%" alt="Chapter 02 of 05, Restricted. A retinal scanner sweeps red across her visor and ACCESS DENIED flashes in magenta neon.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-02-systems-still.webp">
+  <img src="./assets/bands/chapter-02-systems.webp" width="100%" alt="Chapter 02 of 04, Systems. She works at a curved holographic terminal surrounded by floating code panels.">
 </picture>
 
-### 02 · Restricted: two private projects
-
-<code>SHOWN</code> <sub>screenshots ·</sub> <code>STATED</code> <sub>descriptions and figures, dated · source private</sub>
-
-<!-- ACTIVITY:START -->
-<code>GENERATED</code> 2026-11-29 from GitHub's API: **8,684 of my 9,672** contributions in the past year were in private repositories.
-<!-- ACTIVITY:END -->
-
-<details>
-<summary><b>Open the two private projects</b> · Fisher (iPhone, Internet Archive audio) and Domain Dispatch (macOS, field operations)</summary>
-
-The source is private, so this chapter shows the apps and marks every number as my word.
-GitHub counts the work without showing it, as the figure above.
-
-### Fisher: the Internet Archive's audio as a music app
-
-<code>SHOWN</code> <sub>iPhone app · Swift · SwiftUI · Go backend · in development</sub>
-
-An iPhone app and Go backend that make audio hosted on the Internet Archive feel like a music
-app: mixes built by stated rules, a home feed that learns from listening on the device, and a
-note on each recording's history.
-
-<img src="./assets/work/fisher.webp" width="100%" alt="Three iPhone screens from Fisher. Home shows generated Popular Mixes with mosaic covers and a Trending Now row. The Hip Hop Essentials playlist shows its mosaic cover and track list. The player shows a Dr. Dre recording with an About this recording note.">
-
-**Status:** in development, not in any app store; <code>STATED</code> 629 commits as of
-2026-10-16. Pictured: the iPhone app.
-
-### Domain Dispatch: field operations where the network drops
-
-<code>SHOWN</code> <sub>macOS app · Swift · SwiftUI · Vapor · Kotlin · alpha</sub>
-
-One live map for teams working where connectivity ends: drones, vehicles, traffic cameras,
-aircraft, weather and mesh radios, with mission planning and dispatch. Offline-first: map
-packs, a sync queue that drains on reconnect, and a status bar that says what is connected.
-It speaks Cursor-on-Target over an embedded TAK relay, MQTT and HLS.
-
-<img src="./assets/work/domain-dispatch-map.webp" width="100%" alt="Domain Dispatch live map on macOS: a public traffic camera feed open beside the operator's own entities on a blurred satellite map, a status bar reporting a camera source unavailable and no devices connected, and a sidebar running from Live Map to Offline Maps.">
-<p align="center"><sub><i>The basemap is blurred, and the camera's agency badge and state obscured, because the console is pointed at a real place.</i></sub></p>
-
-**The failure worth designing for is the invisible one.** An elevation lookup cached network
-failures as "no data", so an operator could plan offline, reconnect, and never get the terrain
-warning back. The fix separates *checking* from *could not check* from *no conflict*: an absent
-answer that renders as "clear" fails in the dangerous direction. The lookup also sends planned
-coordinates to a third party, so it is opt-in.
-
-**Status:** alpha; <code>STATED</code> v0.193.0-alpha as of 2026-10-16. Pictured: the macOS
-app; the iOS app, Vapor service and Android companion are not. No claim of field use.
-
-<details>
-<summary><b>Declassify the repository figures</b> · <code>STATED</code> 2026-10-16</summary>
-
-| Domain Dispatch, private repository | Count |
-|---|--:|
-| Commits | 1,497 |
-| Tests | about 3,600 |
-| Automated quality gates | 44 |
-| Self-tests that prove a gate fails when it should | 27 |
-
-<sub>Counted from the private repository on 2026-10-16. No counting method is published, so read these as my record.</sub>
-
-</details>
-
-</details>
-
----
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-03-systems-still.webp">
-  <img src="./assets/bands/chapter-03-systems.webp" width="100%" alt="Chapter 03 of 05, Systems. She works at a curved holographic terminal surrounded by floating code panels.">
-</picture>
-
-### 03 · Systems: how I work
+### 02 · Systems: how I work
 
 <code>STATED</code> <sub>from my own build notes ·</sub> <code>PUBLIC</code> <sub>one pull request and one command you can run</sub>
 
@@ -281,11 +195,11 @@ same file, for gates that cannot fail, and for records claiming more certainty t
 ---
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-04-toolkit-still.webp">
-  <img src="./assets/bands/chapter-04-toolkit.webp" width="100%" alt="Chapter 04 of 05, Toolkit. A gloved hand pulls holographic tools out of the air in cyan and violet.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-03-toolkit-still.webp">
+  <img src="./assets/bands/chapter-03-toolkit.webp" width="100%" alt="Chapter 03 of 04, Toolkit. A gloved hand pulls holographic tools out of the air in cyan and violet.">
 </picture>
 
-### 04 · Toolkit: what I work with
+### 03 · Toolkit: what I work with
 
 <code>STATED</code> <sub>my list; Go, Python, Swift and GitHub Actions can be read in the public code linked above.</sub>
 
@@ -314,7 +228,7 @@ flowchart TD
   S["App captures"] --> W["gen/work_shots.py<br/>framing, location blur"]
   W --> P["Screenshots"]
   G["GitHub's API"] --> C["gen/stats_cards.py<br/>daily at 06:17 UTC"]
-  C --> L["Status panel, private count,<br/>ops log"]
+  C --> L["Ops log"]
 ```
 
 </details>
@@ -322,11 +236,11 @@ flowchart TD
 ---
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-05-exit-still.webp">
-  <img src="./assets/bands/chapter-05-exit.webp" width="100%" alt="Chapter 05 of 05, Exit. She walks a corridor of falling binary towards a white gateway and steps through into light.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-04-exit-still.webp">
+  <img src="./assets/bands/chapter-04-exit.webp" width="100%" alt="Chapter 04 of 04, Exit. She walks a corridor of falling binary towards a white gateway and steps through into light.">
 </picture>
 
-### 05 · Exit: check the record
+### 04 · Exit: check the record
 
 <code>PUBLIC</code> <sub>every link opens a public record</sub>
 

@@ -1,7 +1,7 @@
 """Frame screenshots of the in-development work in the profile's panel style.
 
 Reads the raw captures from source/shots/ and writes framed composites to
-assets/work/. The frame matches gen/stats_cards.py: near black ground, a cyan to
+assets/work/. The frame: near black ground, a cyan to
 magenta gradient edge, bracket corners, and a faint scanline veil over the capture
 so the shots sit in the same world as the rest of the page.
 
@@ -267,11 +267,7 @@ def split_panel(t=DARK):
 
 
 # name: (rows, theme). HelloGitty is built separately by split_panel(), both themes at once.
-LAYOUTS = {
-    "fisher.webp": ([[("fisher-home.png", 352), ("fisher-playlist.png", 352), ("fisher-player.png", 352)]], DARK),
-    "domain-dispatch-map.webp": ([[("dd-map.webp", 1120)]], DARK),
-    "domain-dispatch-plan.webp": ([[("dd-planning.webp", 1120)]], DARK),
-}
+LAYOUTS = {}
 
 
 def main(only=None):

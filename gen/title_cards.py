@@ -11,7 +11,7 @@ Type floor: a 1200 px band is shown at 358 px on a phone (x0.298), so 12 px ther
 40.2 px here. Titles are 52 px and labels 42 px.
 
     python3 gen/title_cards.py              # every band
-    python3 gen/title_cards.py hero 03      # some bands
+    python3 gen/title_cards.py hero 02      # some bands
 
 Needs numpy and Pillow, and DejaVu Sans Mono (same lineage as Menlo, which ascii_film.py
 used); Menlo is the fallback.
@@ -60,22 +60,18 @@ def chapter(num, title, src, box_x1, still, old, mode="plate", cursor=True, curs
                 lines=[(f"{num} //", 42, CYAN, False, 44, 42), (title, 52, BONE, True, 44, 92)])
 
 
-CHAPTERS = 5
+CHAPTERS = 4
 
 
 # Footage -> chapter. Chapter 00 (the public work) has no band: the hero is its frame, so the
 # first screen carries one moving element. The source bands keep their ascii_film.py names;
 # box_x1 stops each title zone short of the figure or light in that footage (checked frame
-# by frame). Chapter 02's footage has ACCESS DENIED passing under the title, so only the old
-# letter strokes are repainted there, the cursor stays off while the sign is lit (frames
-# 11-29), and its still is a lit frame.
+# by frame).
 SPECS.update({
     "01": chapter("01", "HELLOGITTY", "chapter-01-selected-work.webp", 470, 8, ("01", "SELECTED WORK", "what I have built")),
-    "02": chapter("02", "RESTRICTED", "chapter-02-restricted.webp", 380, 20, ("02", "RESTRICTED", "private repositories"),
-                  mode="strokes", cursor_off=[(11, 30)]),
-    "03": chapter("03", "SYSTEMS", "chapter-03-systems.webp", 330, 15, ("03", "SYSTEMS", "how I engineer")),
-    "04": chapter("04", "TOOLKIT", "chapter-04-toolkit.webp", 330, 27, ("04", "TOOLKIT", "what I build with")),
-    "05": chapter("05", "EXIT", "chapter-05-exit.webp", 300, 27, ("05", "EXIT", "end of transmission")),
+    "02": chapter("02", "SYSTEMS", "chapter-03-systems.webp", 330, 15, ("03", "SYSTEMS", "how I engineer")),
+    "03": chapter("03", "TOOLKIT", "chapter-04-toolkit.webp", 330, 27, ("04", "TOOLKIT", "what I build with")),
+    "04": chapter("04", "EXIT", "chapter-05-exit.webp", 300, 27, ("05", "EXIT", "end of transmission")),
 })
 
 
