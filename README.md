@@ -114,7 +114,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 </details>
 
 <!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2026-12-16 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 13 merged · 19 open · 7 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<sub><code>GENERATED</code> 2026-12-17 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 13 merged · 19 open · 7 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
 <!-- UPSTREAM_CAPTION:END -->
 
 ---
