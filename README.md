@@ -46,13 +46,13 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 | `MERGED` | [fix(ui): align info icon tooltips in user creation form (#19017)](https://github.com/OpenCTI-Platform/opencti/pull/19108)<br><sub>OpenCTI-Platform/opencti #19108 · opened 2026-10-19 · merged 2026-11-04</sub> |
 | `MERGED` | [fix(ui): fix SMTP configuration margin and empty value display (#18931)](https://github.com/OpenCTI-Platform/opencti/pull/19110)<br><sub>OpenCTI-Platform/opencti #19110 · opened 2026-10-20 · merged 2026-10-23</sub> |
 | `MERGED` | [Add Arabic-script specifics to hardening reference (#1009)](https://github.com/pbakaus/impeccable/pull/1084)<br><sub>pbakaus/impeccable #1084 · opened 2026-10-19 · merged 2026-10-21</sub> |
-| `OPEN` | [docs: document skip/skipAfter limitations under multiphase evaluation (#804)](https://github.com/corazawaf/coraza/pull/1785)<br><sub>corazawaf/coraza #1785 · opened 2026-10-19</sub> |
-| `OPEN` | [fix: Use underscore in getobject\_Fetch\_Pack\_get category name](https://github.com/XRPLF/xrpld/pull/8720)<br><sub>XRPLF/xrpld #8720 · opened 2026-11-12</sub> |
-| `OPEN` | [refactor: Move generateBlindingFactor() from protocol to test utilities](https://github.com/XRPLF/xrpld/pull/8644)<br><sub>XRPLF/xrpld #8644 · opened 2026-10-27</sub> |
-| `OPEN` | [feat: add AssetScale.ZERO and use it for the AssetScale defaults](https://github.com/XRPLF/xrpl4j/pull/933)<br><sub>XRPLF/xrpl4j #933 · opened 2026-12-15</sub> |
-| `OPEN` | [fix: add missing f-string prefix to five binary codec error messages](https://github.com/XRPLF/xrpl-py/pull/1082)<br><sub>XRPLF/xrpl-py #1082 · opened 2026-11-12</sub> |
-| `OPEN` | [feat: Add Wallet.from\_mnemonic() for BIP39 mnemonic-derived wallets](https://github.com/XRPLF/xrpl-py/pull/1069)<br><sub>XRPLF/xrpl-py #1069 · opened 2026-10-26</sub> |
-| `OPEN` | [chore: remove @Beta from AMM, Clawback, DID, Oracle and MPT types](https://github.com/XRPLF/xrpl4j/pull/932)<br><sub>XRPLF/xrpl4j #932 · opened 2026-12-15</sub> |
+| `OPEN` | [fix: accept a hex issuer next to mpt\_issuance\_id in HopType](https://github.com/XRPLF/xrpl4j/pull/949)<br><sub>XRPLF/xrpl4j #949 · opened 2026-12-21</sub> |
+| `OPEN` | [fix: Accept \`true\` for the fixed ledger\_entry locators](https://github.com/XRPLF/rpc-spec/pull/42)<br><sub>XRPLF/rpc-spec #42 · opened 2026-12-21</sub> |
+| `OPEN` | [fix: use deterministic parentCloseTime for ClaimReward sfRewardTime](https://github.com/Xahau/xahaud/pull/927)<br><sub>Xahau/xahaud #927 · opened 2026-10-28</sub> |
+| `OPEN` | [fix: reset UNLReport ActiveValidators when the first report is VL-only](https://github.com/Xahau/xahaud/pull/928)<br><sub>Xahau/xahaud #928 · opened 2026-10-28</sub> |
+| `OPEN` | [refactor: share useBoardsFetcher with LoadBoardEditor](https://github.com/cboard-org/cboard/pull/2734)<br><sub>cboard-org/cboard #2734 · opened 2026-12-21</sub> |
+| `OPEN` | [fix: map ParentBatchID and DeliveredAmount in TransactionMetadata](https://github.com/XRPLF/xrpl4j/pull/947)<br><sub>XRPLF/xrpl4j #947 · opened 2026-12-21</sub> |
+| `OPEN` | [feat: add Payment.deliverMax() for the DeliverMax field](https://github.com/XRPLF/xrpl4j/pull/948)<br><sub>XRPLF/xrpl4j #948 · opened 2026-12-21</sub> |
 
 </details>
 
@@ -61,28 +61,42 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 | State | Pull request |
 |---|---|
-| `OPEN` | [fix: reset UNLReport ActiveValidators when the first report is VL-only](https://github.com/Xahau/xahaud/pull/928)<br><sub>Xahau/xahaud #928 · opened 2026-10-28</sub> |
-| `OPEN` | [fix: use deterministic parentCloseTime for ClaimReward sfRewardTime](https://github.com/Xahau/xahaud/pull/927)<br><sub>Xahau/xahaud #927 · opened 2026-10-28</sub> |
+| `OPEN` | [fix: keep type and type\_hex on PathStep and ignore them in the binary codec](https://github.com/XRPLF/xrpl4j/pull/946)<br><sub>XRPLF/xrpl4j #946 · opened 2026-12-21</sub> |
+| `OPEN` | [fix: Use underscore in getobject\_Fetch\_Pack\_get category name](https://github.com/XRPLF/xrpld/pull/8720)<br><sub>XRPLF/xrpld #8720 · opened 2026-11-12</sub> |
+| `OPEN` | [refactor: Move generateBlindingFactor() from protocol to test utilities](https://github.com/XRPLF/xrpld/pull/8644)<br><sub>XRPLF/xrpld #8644 · opened 2026-10-27</sub> |
+| `OPEN` | [feat: add AssetScale.ZERO and use it for the AssetScale defaults](https://github.com/XRPLF/xrpl4j/pull/933)<br><sub>XRPLF/xrpl4j #933 · opened 2026-12-15</sub> |
+| `OPEN` | [fix: add missing f-string prefix to five binary codec error messages](https://github.com/XRPLF/xrpl-py/pull/1082)<br><sub>XRPLF/xrpl-py #1082 · opened 2026-11-12</sub> |
+| `OPEN` | [feat: Add Wallet.from\_mnemonic() for BIP39 mnemonic-derived wallets](https://github.com/XRPLF/xrpl-py/pull/1069)<br><sub>XRPLF/xrpl-py #1069 · opened 2026-10-26</sub> |
+| `OPEN` | [chore: remove @Beta from AMM, Clawback, DID, Oracle and MPT types](https://github.com/XRPLF/xrpl4j/pull/932)<br><sub>XRPLF/xrpl4j #932 · opened 2026-12-15</sub> |
 | `OPEN` | [refactor: Skip transaction serialization on dry runs](https://github.com/XRPLF/xrpld/pull/8922)<br><sub>XRPLF/xrpld #8922 · opened 2026-12-14</sub> |
 | `OPEN` | [fix: Handle URIToken in account\_lines marker lookup](https://github.com/Xahau/xahaud/pull/925)<br><sub>Xahau/xahaud #925 · opened 2026-10-27</sub> |
 | `OPEN` | [fix: \[api\] return proper REST response from auth key pin endpoint](https://github.com/MISP/MISP/pull/11222)<br><sub>MISP/MISP #11222 · opened 2026-10-20</sub> |
+
+</details>
+
+<details>
+<summary>Page 4 - pull requests 31 to 40</summary>
+
+| State | Pull request |
+|---|---|
 | `OPEN` | [fix: remove misleading getDefaultRipple() from TrustLine and account\_lines](https://github.com/Xahau/xahaud/pull/926)<br><sub>Xahau/xahaud #926 · opened 2026-10-27</sub> |
 | `OPEN` | [FIX: All Plates Stats missing when a plate has only unprintable objects](https://github.com/bambulab/BambuStudio/pull/13385)<br><sub>bambulab/BambuStudio #13385 · opened 2026-11-28</sub> |
 | `OPEN` | [cmd/go: clarify test cache behavior for file metadata](https://github.com/golang/go/pull/82377)<br><sub>golang/go #82377 · opened 2026-10-20</sub> |
 | `OPEN` | [Enforce the 128 KB emoji size limit in slack-gif-creator validate\_gif](https://github.com/anthropics/skills/pull/2174)<br><sub>anthropics/skills #2174 · opened 2026-11-10</sub> |
 | `OPEN` | [fix: Show the Payment Channels row on the account page](https://github.com/ripple/explorer/pull/1386)<br><sub>ripple/explorer #1386 · opened 2026-11-08</sub> |
+| `OPEN` | [fix: Skip fee subtraction for sponsor-paid escrow transactions](https://github.com/ripple/explorer/pull/1383)<br><sub>ripple/explorer #1383 · opened 2026-10-26</sub> |
+| `OPEN` | [fix: guard against duplicate-id responses in WebSocket handler](https://github.com/XRPLF/xrpl-py/pull/1070)<br><sub>XRPLF/xrpl-py #1070 · opened 2026-10-27</sub> |
+| `CLOSED` | [docs: document skip/skipAfter limitations under multiphase evaluation (#804)](https://github.com/corazawaf/coraza/pull/1785)<br><sub>corazawaf/coraza #1785 · opened 2026-10-19 · closed without merging</sub> |
+| `CLOSED` | [refactor: Pass TMTransaction by pointer in Overlay::relay](https://github.com/XRPLF/xrpld/pull/8731)<br><sub>XRPLF/xrpld #8731 · opened 2026-11-17 · closed without merging</sub> |
+| `CLOSED` | [Warn on unrecognized keys in target dictionaries](https://github.com/yonaskolb/XcodeGen/pull/1660)<br><sub>yonaskolb/XcodeGen #1660 · opened 2026-10-23 · closed without merging</sub> |
 
 </details>
 
 <details>
-<summary>Page 4 - pull requests 31 to 39</summary>
+<summary>Page 5 - pull requests 41 to 45</summary>
 
 | State | Pull request |
 |---|---|
-| `OPEN` | [fix: Skip fee subtraction for sponsor-paid escrow transactions](https://github.com/ripple/explorer/pull/1383)<br><sub>ripple/explorer #1383 · opened 2026-10-26</sub> |
-| `OPEN` | [fix: guard against duplicate-id responses in WebSocket handler](https://github.com/XRPLF/xrpl-py/pull/1070)<br><sub>XRPLF/xrpl-py #1070 · opened 2026-10-27</sub> |
-| `CLOSED` | [refactor: Pass TMTransaction by pointer in Overlay::relay](https://github.com/XRPLF/xrpld/pull/8731)<br><sub>XRPLF/xrpld #8731 · opened 2026-11-17 · closed without merging</sub> |
-| `CLOSED` | [Warn on unrecognized keys in target dictionaries](https://github.com/yonaskolb/XcodeGen/pull/1660)<br><sub>yonaskolb/XcodeGen #1660 · opened 2026-10-23 · closed without merging</sub> |
 | `CLOSED` | [feat(chat): auto-favorite nodes on direct message](https://github.com/meshtastic/web/pull/1491)<br><sub>meshtastic/web #1491 · opened 2026-10-27 · closed without merging</sub> |
 | `CLOSED` | [fix(ui): separate indicator list column values in the Knowledge tab (#18163)](https://github.com/OpenCTI-Platform/opencti/pull/19154)<br><sub>OpenCTI-Platform/opencti #19154 · opened 2026-10-21 · closed without merging</sub> |
 | `CLOSED` | [fix: Skip marker transaction in accountTxPage instead of dropping it](https://github.com/Xahau/xahaud/pull/920)<br><sub>Xahau/xahaud #920 · opened 2026-10-26 · closed without merging</sub> |
@@ -93,6 +107,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 | State | Issue |
 |---|---|
+| `REPORTED` | [README Setup steps only work on Windows](https://github.com/ephemeralwx/VisioALS/issues/1)<br><sub>ephemeralwx/VisioALS #1 · opened 2026-12-21 · open</sub> |
 | `REPORTED` | [Binary codec throws \`java.lang.Error\` instead of exceptions (\`BinaryParser.readFieldHeader\`, \`AmountType.assertIouIsValid\`)](https://github.com/XRPLF/xrpl4j/issues/883)<br><sub>XRPLF/xrpl4j #883 · opened 2026-11-25 · closed 2026-12-15 as completed · fix PR #922 merged</sub> |
 | `REPORTED` | [Selector / MultiSelector: empty-search message inside \`role="listbox"\` fails axe \`aria-required-children\` (critical)](https://github.com/meta/astryx/issues/13842)<br><sub>meta/astryx #13842 · opened 2026-11-26 · closed 2026-11-27 as completed · fix PR #12087 merged</sub> |
 | `REPORTED` | [\[Feature\] audit: flag physical CSS properties on RTL pages](https://github.com/pbakaus/impeccable/issues/1113)<br><sub>pbakaus/impeccable #1113 · opened 2026-10-22 · closed 2026-11-09 as completed · fix PR #1114 merged</sub> |
@@ -114,7 +129,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 </details>
 
 <!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2026-12-20 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 13 merged · 19 open · 7 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<sub><code>GENERATED</code> 2026-12-21 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 13 merged · 24 open · 8 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
 <!-- UPSTREAM_CAPTION:END -->
 
 ---
