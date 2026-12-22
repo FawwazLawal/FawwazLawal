@@ -186,7 +186,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 | State | Issue |
 |---|---|
-| `REPORTED` | [Archived tasks table: a long archive error is cut off in the State column](https://github.com/BaaRai/ARTEX/issues/1916)<br><sub>BaaRai/ARTEX #1916 · opened 2026-12-21 · open · fix PR #1922 open</sub> |
+| `REPORTED` | [Archived tasks table: a long archive error is cut off in the State column](https://github.com/BaaRai/ARTEX/issues/1916)<br><sub>BaaRai/ARTEX #1916 · opened 2026-12-21 · closed 2026-12-22 as completed · fix PR #1922 merged</sub> |
 | `REPORTED` | [README Setup steps only work on Windows](https://github.com/ephemeralwx/VisioALS/issues/1)<br><sub>ephemeralwx/VisioALS #1 · opened 2026-12-21 · open</sub> |
 | `REPORTED` | [Binary codec throws \`java.lang.Error\` instead of exceptions (\`BinaryParser.readFieldHeader\`, \`AmountType.assertIouIsValid\`)](https://github.com/XRPLF/xrpl4j/issues/883)<br><sub>XRPLF/xrpl4j #883 · opened 2026-11-25 · closed 2026-12-15 as completed · fix PR #922 merged</sub> |
 | `REPORTED` | [Selector / MultiSelector: empty-search message inside \`role="listbox"\` fails axe \`aria-required-children\` (critical)](https://github.com/meta/astryx/issues/13842)<br><sub>meta/astryx #13842 · opened 2026-11-26 · closed 2026-11-27 as completed · fix PR #12087 merged</sub> |
