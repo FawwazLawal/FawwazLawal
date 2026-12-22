@@ -1,150 +1,30 @@
-<!-- Tier 3, art-directed (docs/design/adr-readme-design-language.md). Bands come from gen/title_cards.py.
+<!-- Tier 3, art-directed (docs/design/adr-readme-design-language.md). The film comes from gen/title_cards.py.
 The UPSTREAM and UPSTREAM_CAPTION blocks are rewritten daily by gen/stats_cards.py: change the generator, not the block. -->
-
-<a href="./assets/bands/film.webp" title="Play the uncut 15.7-second film">
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/hero-still.webp">
-  <img src="./assets/bands/hero.webp" width="100%" alt="Fawwaz Lawal, above a blinking prompt cursor. In a band of glowing 0 and 1 glyphs, a netrunner with a silver-lavender bob looks back at the viewer, then turns and heads into a corridor of code. Opens the uncut film.">
-</picture>
-</a>
 
 # Fawwaz Lawal
 
-what we coding today
+**I build software that runs hardware: field operations, drones, and engineering tools. I also send fixes to open-source projects, most often the XRP Ledger.**
+
+<code>STATED</code> <sub>my North Star</sub>
+
+If I had unlimited resources, I would send drones and humanoid robots to Mars to support humanity's exploration of the universe: to find what humanity can become, to find purpose, and to find God in the universe. My two wishes for technology: that AI and robotics take us outward, and that AI makes humanity healthier so we live long enough to see it. Everything I build now should be a step on that road.
 
 <sub><code>PUBLIC</code> one click to check · <code>GENERATED</code> written daily from GitHub's API by a script in this repository, and dated · <code>STATED</code> my word, dated where it changes</sub>
 
-### 00 · Ops log: my pull requests and issues in other people's projects
+### Now building
 
-<code>GENERATED</code> <sub>rebuilt daily from GitHub's API ·</sub> <code>PUBLIC</code> <sub>each row opens the pull request or issue and its history so far</sub>
+<code>PUBLIC</code> <sub>each line opens the code or the record</sub>
 
-**I send fixes upstream, most often to the XRP Ledger and Xahau: their servers, the Java and
-Python client libraries, the XRPL Explorer and the docs. Beyond that: security tooling (OpenCTI,
-MISP, Coraza), impeccable (the design tool I use most), XcodeGen, Meshtastic's web client,
-and Go's `go test` help text.** Open means open: the state column
-comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the maintainers to act on.
-
-<!-- UPSTREAM:START -->
-| State | Pull request |
-|---|---|
-| `MERGED` | [fix(backend): iterate not-yet-handled relationships when restoring a cluster (#17347)](https://github.com/OpenCTI-Platform/opencti/pull/20988)<br><sub>OpenCTI-Platform/opencti #20988 · opened 2026-12-10 · merged 2026-12-16</sub> |
-| `MERGED` | [fix!: throw IllegalArgumentException instead of Error in the binary codec](https://github.com/XRPLF/xrpl4j/pull/922)<br><sub>XRPLF/xrpl4j #922 · opened 2026-12-14 · merged 2026-12-15</sub> |
-| `MERGED` | [fix: fail fast on truncated input in BinaryParser.read(int)](https://github.com/XRPLF/xrpl4j/pull/881)<br><sub>XRPLF/xrpl4j #881 · opened 2026-11-11 · merged 2026-12-09</sub> |
-| `MERGED` | [Fix broken links in XLS-85 and XLS-82 feature pages](https://github.com/ripple/opensource.ripple.com/pull/242)<br><sub>ripple/opensource.ripple.com #242 · opened 2026-10-26 · merged 2026-12-08</sub> |
-| `MERGED` | [fix!: throw IllegalArgumentException for reserved VL first byte and encode overflow](https://github.com/XRPLF/xrpl4j/pull/882)<br><sub>XRPLF/xrpl4j #882 · opened 2026-11-18 · merged 2026-12-07</sub> |
-| `MERGED` | [fix: use filament shrinkage on models painted all over with one filament](https://github.com/OrcaSlicer/OrcaSlicer/pull/18065)<br><sub>OrcaSlicer/OrcaSlicer #18065 · opened 2026-12-01 · merged 2026-12-02</sub> |
-| `MERGED` | [fix: stop macOS text replacement rewriting multiline settings fields](https://github.com/OrcaSlicer/OrcaSlicer/pull/17976)<br><sub>OrcaSlicer/OrcaSlicer #17976 · opened 2026-11-28 · merged 2026-11-28</sub> |
-| `MERGED` | [fix(ui): align info icons in CSV and JSON mapper forms (#19622)](https://github.com/OpenCTI-Platform/opencti/pull/19663)<br><sub>OpenCTI-Platform/opencti #19663 · opened 2026-11-05 · merged 2026-11-18</sub> |
-| `MERGED` | [audit: add RTL checks to Responsive Design dimension](https://github.com/pbakaus/impeccable/pull/1114)<br><sub>pbakaus/impeccable #1114 · opened 2026-10-22 · merged 2026-11-09</sub> |
-| `MERGED` | [fix: correct 2-byte variable-length decode formula in BinaryParser](https://github.com/XRPLF/xrpl4j/pull/858)<br><sub>XRPLF/xrpl4j #858 · opened 2026-10-26 · merged 2026-11-04</sub> |
-
-<details>
-<summary>Page 2 - pull requests 11 to 20</summary>
-
-| State | Pull request |
-|---|---|
-| `MERGED` | [fix(ui): align info icon tooltips in user creation form (#19017)](https://github.com/OpenCTI-Platform/opencti/pull/19108)<br><sub>OpenCTI-Platform/opencti #19108 · opened 2026-10-19 · merged 2026-11-04</sub> |
-| `MERGED` | [fix(ui): fix SMTP configuration margin and empty value display (#18931)](https://github.com/OpenCTI-Platform/opencti/pull/19110)<br><sub>OpenCTI-Platform/opencti #19110 · opened 2026-10-20 · merged 2026-10-23</sub> |
-| `MERGED` | [Add Arabic-script specifics to hardening reference (#1009)](https://github.com/pbakaus/impeccable/pull/1084)<br><sub>pbakaus/impeccable #1084 · opened 2026-10-19 · merged 2026-10-21</sub> |
-| `OPEN` | [fix: accept a hex issuer next to mpt\_issuance\_id in HopType](https://github.com/XRPLF/xrpl4j/pull/949)<br><sub>XRPLF/xrpl4j #949 · opened 2026-12-21</sub> |
-| `OPEN` | [fix: Accept \`true\` for the fixed ledger\_entry locators](https://github.com/XRPLF/rpc-spec/pull/42)<br><sub>XRPLF/rpc-spec #42 · opened 2026-12-21</sub> |
-| `OPEN` | [fix: use deterministic parentCloseTime for ClaimReward sfRewardTime](https://github.com/Xahau/xahaud/pull/927)<br><sub>Xahau/xahaud #927 · opened 2026-10-28</sub> |
-| `OPEN` | [fix: reset UNLReport ActiveValidators when the first report is VL-only](https://github.com/Xahau/xahaud/pull/928)<br><sub>Xahau/xahaud #928 · opened 2026-10-28</sub> |
-| `OPEN` | [refactor: share useBoardsFetcher with LoadBoardEditor](https://github.com/cboard-org/cboard/pull/2734)<br><sub>cboard-org/cboard #2734 · opened 2026-12-21</sub> |
-| `OPEN` | [fix: map ParentBatchID and DeliveredAmount in TransactionMetadata](https://github.com/XRPLF/xrpl4j/pull/947)<br><sub>XRPLF/xrpl4j #947 · opened 2026-12-21</sub> |
-| `OPEN` | [feat: add Payment.deliverMax() for the DeliverMax field](https://github.com/XRPLF/xrpl4j/pull/948)<br><sub>XRPLF/xrpl4j #948 · opened 2026-12-21</sub> |
-
-</details>
-
-<details>
-<summary>Page 3 - pull requests 21 to 30</summary>
-
-| State | Pull request |
-|---|---|
-| `OPEN` | [fix: keep type and type\_hex on PathStep and ignore them in the binary codec](https://github.com/XRPLF/xrpl4j/pull/946)<br><sub>XRPLF/xrpl4j #946 · opened 2026-12-21</sub> |
-| `OPEN` | [fix: Use underscore in getobject\_Fetch\_Pack\_get category name](https://github.com/XRPLF/xrpld/pull/8720)<br><sub>XRPLF/xrpld #8720 · opened 2026-11-12</sub> |
-| `OPEN` | [refactor: Move generateBlindingFactor() from protocol to test utilities](https://github.com/XRPLF/xrpld/pull/8644)<br><sub>XRPLF/xrpld #8644 · opened 2026-10-27</sub> |
-| `OPEN` | [feat: add AssetScale.ZERO and use it for the AssetScale defaults](https://github.com/XRPLF/xrpl4j/pull/933)<br><sub>XRPLF/xrpl4j #933 · opened 2026-12-15</sub> |
-| `OPEN` | [fix: add missing f-string prefix to five binary codec error messages](https://github.com/XRPLF/xrpl-py/pull/1082)<br><sub>XRPLF/xrpl-py #1082 · opened 2026-11-12</sub> |
-| `OPEN` | [feat: Add Wallet.from\_mnemonic() for BIP39 mnemonic-derived wallets](https://github.com/XRPLF/xrpl-py/pull/1069)<br><sub>XRPLF/xrpl-py #1069 · opened 2026-10-26</sub> |
-| `OPEN` | [chore: remove @Beta from AMM, Clawback, DID, Oracle and MPT types](https://github.com/XRPLF/xrpl4j/pull/932)<br><sub>XRPLF/xrpl4j #932 · opened 2026-12-15</sub> |
-| `OPEN` | [refactor: Skip transaction serialization on dry runs](https://github.com/XRPLF/xrpld/pull/8922)<br><sub>XRPLF/xrpld #8922 · opened 2026-12-14</sub> |
-| `OPEN` | [fix: Handle URIToken in account\_lines marker lookup](https://github.com/Xahau/xahaud/pull/925)<br><sub>Xahau/xahaud #925 · opened 2026-10-27</sub> |
-| `OPEN` | [fix: \[api\] return proper REST response from auth key pin endpoint](https://github.com/MISP/MISP/pull/11222)<br><sub>MISP/MISP #11222 · opened 2026-10-20</sub> |
-
-</details>
-
-<details>
-<summary>Page 4 - pull requests 31 to 40</summary>
-
-| State | Pull request |
-|---|---|
-| `OPEN` | [fix: remove misleading getDefaultRipple() from TrustLine and account\_lines](https://github.com/Xahau/xahaud/pull/926)<br><sub>Xahau/xahaud #926 · opened 2026-10-27</sub> |
-| `OPEN` | [FIX: All Plates Stats missing when a plate has only unprintable objects](https://github.com/bambulab/BambuStudio/pull/13385)<br><sub>bambulab/BambuStudio #13385 · opened 2026-11-28</sub> |
-| `OPEN` | [cmd/go: clarify test cache behavior for file metadata](https://github.com/golang/go/pull/82377)<br><sub>golang/go #82377 · opened 2026-10-20</sub> |
-| `OPEN` | [Enforce the 128 KB emoji size limit in slack-gif-creator validate\_gif](https://github.com/anthropics/skills/pull/2174)<br><sub>anthropics/skills #2174 · opened 2026-11-10</sub> |
-| `OPEN` | [fix: Show the Payment Channels row on the account page](https://github.com/ripple/explorer/pull/1386)<br><sub>ripple/explorer #1386 · opened 2026-11-08</sub> |
-| `OPEN` | [fix: Skip fee subtraction for sponsor-paid escrow transactions](https://github.com/ripple/explorer/pull/1383)<br><sub>ripple/explorer #1383 · opened 2026-10-26</sub> |
-| `OPEN` | [fix: guard against duplicate-id responses in WebSocket handler](https://github.com/XRPLF/xrpl-py/pull/1070)<br><sub>XRPLF/xrpl-py #1070 · opened 2026-10-27</sub> |
-| `CLOSED` | [docs: document skip/skipAfter limitations under multiphase evaluation (#804)](https://github.com/corazawaf/coraza/pull/1785)<br><sub>corazawaf/coraza #1785 · opened 2026-10-19 · closed without merging</sub> |
-| `CLOSED` | [refactor: Pass TMTransaction by pointer in Overlay::relay](https://github.com/XRPLF/xrpld/pull/8731)<br><sub>XRPLF/xrpld #8731 · opened 2026-11-17 · closed without merging</sub> |
-| `CLOSED` | [Warn on unrecognized keys in target dictionaries](https://github.com/yonaskolb/XcodeGen/pull/1660)<br><sub>yonaskolb/XcodeGen #1660 · opened 2026-10-23 · closed without merging</sub> |
-
-</details>
-
-<details>
-<summary>Page 5 - pull requests 41 to 45</summary>
-
-| State | Pull request |
-|---|---|
-| `CLOSED` | [feat(chat): auto-favorite nodes on direct message](https://github.com/meshtastic/web/pull/1491)<br><sub>meshtastic/web #1491 · opened 2026-10-27 · closed without merging</sub> |
-| `CLOSED` | [fix(ui): separate indicator list column values in the Knowledge tab (#18163)](https://github.com/OpenCTI-Platform/opencti/pull/19154)<br><sub>OpenCTI-Platform/opencti #19154 · opened 2026-10-21 · closed without merging</sub> |
-| `CLOSED` | [fix: Skip marker transaction in accountTxPage instead of dropping it](https://github.com/Xahau/xahaud/pull/920)<br><sub>Xahau/xahaud #920 · opened 2026-10-26 · closed without merging</sub> |
-| `CLOSED` | [test: port PySpark Catalog.listFunctions doctest](https://github.com/lakehq/sail/pull/2821)<br><sub>lakehq/sail #2821 · opened 2026-10-21 · closed without merging</sub> |
-| `CLOSED` | [Fix Accept-Encoding quality parameter handling for gzip](https://github.com/hapifhir/hapi-fhir/pull/8530)<br><sub>hapifhir/hapi-fhir #8530 · opened 2026-10-20 · closed without merging</sub> |
-
-</details>
-
-| State | Issue |
-|---|---|
-| `REPORTED` | [README Setup steps only work on Windows](https://github.com/ephemeralwx/VisioALS/issues/1)<br><sub>ephemeralwx/VisioALS #1 · opened 2026-12-21 · open</sub> |
-| `REPORTED` | [Binary codec throws \`java.lang.Error\` instead of exceptions (\`BinaryParser.readFieldHeader\`, \`AmountType.assertIouIsValid\`)](https://github.com/XRPLF/xrpl4j/issues/883)<br><sub>XRPLF/xrpl4j #883 · opened 2026-11-25 · closed 2026-12-15 as completed · fix PR #922 merged</sub> |
-| `REPORTED` | [Selector / MultiSelector: empty-search message inside \`role="listbox"\` fails axe \`aria-required-children\` (critical)](https://github.com/meta/astryx/issues/13842)<br><sub>meta/astryx #13842 · opened 2026-11-26 · closed 2026-11-27 as completed · fix PR #12087 merged</sub> |
-| `REPORTED` | [\[Feature\] audit: flag physical CSS properties on RTL pages](https://github.com/pbakaus/impeccable/issues/1113)<br><sub>pbakaus/impeccable #1113 · opened 2026-10-22 · closed 2026-11-09 as completed · fix PR #1114 merged</sub> |
-| `REPORTED` | [CI example runs \`--lint\` on an unformatted codebase (exits 1 on first run)](https://github.com/nicklockwood/SwiftFormat/issues/2782)<br><sub>nicklockwood/SwiftFormat #2782 · opened 2026-10-19 · closed 2026-10-23 as not planned · fix PR #2783 closed without merging</sub> |
-| `REPORTED` | [\`--help\` omits \`context\` and other routed commands while listing \`telemetry\`](https://github.com/pbakaus/impeccable/issues/1085)<br><sub>pbakaus/impeccable #1085 · opened 2026-10-19 · closed 2026-10-20 as not planned</sub> |
-<!-- UPSTREAM:END -->
-
-<details>
-<summary><b>Field notes: what each merged change does</b></summary>
-
-- **impeccable** · [Add Arabic-script specifics to hardening reference](https://github.com/pbakaus/impeccable/pull/1084). Merged: the hardening guide now covers Arabic-script text: keep zero-width non-joiners, handle the Persian and Arabic forms of Yeh and Kaf, and format digits and calendars by locale.
-- **impeccable** · [audit: add RTL checks to Responsive Design dimension](https://github.com/pbakaus/impeccable/pull/1114). Merged: the audit's responsive score now includes right-to-left checks: on pages declared RTL, physical CSS such as `margin-left` becomes something to verify in the render, with the cases where it is still correct.
-- **OpenCTI** · [Fix SMTP configuration margin and empty value display](https://github.com/OpenCTI-Platform/opencti/pull/19110). Merged: an empty setting shows the platform's plain dash instead of a dash in a chip.
-- **OpenCTI** · [Align info icon tooltips in user creation form](https://github.com/OpenCTI-Platform/opencti/pull/19108). Merged: on the user creation form the info icons now sit level with their labels, 4px from the text; on the Confidences tab the icon now sits level with its label; in the user sidebar the icons, which sat flush against their text, are now 4px from it.
-- **OpenCTI** · [Align info icons in CSV and JSON mapper forms](https://github.com/OpenCTI-Platform/opencti/pull/19663). Merged: seven misplaced icons and gaps across the CSV and JSON mapper forms are fixed: each info icon lines up with the label or field it explains, the CSV separator options get room below their label, and each JSON attribute's settings icon is level with its JSON Path input.
-- **xrpl4j** · [Correct 2-byte variable-length decode formula in BinaryParser](https://github.com/XRPLF/xrpl4j/pull/858). Merged: the Java library's binary codec now decodes field lengths of 193 to 12,480 bytes correctly, which it had been reading 12,242 too low.
-- **OrcaSlicer** · [Stop macOS text replacement rewriting multiline settings fields](https://github.com/OrcaSlicer/OrcaSlicer/pull/17976). Merged: on a Mac with a system text replacement such as `<=` to `≤`, showing a multiline settings field no longer rewrites its text, so stock start G-code that uses `<=` still slices.
-
-</details>
-
-<!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2026-12-21 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 13 merged · 24 open · 8 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
-<!-- UPSTREAM_CAPTION:END -->
+- **[HelloGitty](https://github.com/FawwazLawal/hellogitty)**: a local dashboard that sorts every pull request and issue I have open on GitHub by whose move it is. Go and SQLite; one `go install`.
+- **[HelloGitty for Chrome](https://github.com/FawwazLawal/Hello_Gitty_Ext)**: the same board as a Chrome extension, its classifier compiled to WebAssembly from HelloGitty's own code. Builds from source; not yet on the Chrome Web Store.
+- **[Fixes to the XRP Ledger's servers and client libraries](#ops-log-my-pull-requests-and-issues-in-other-peoples-projects)**: the ops log below, rebuilt daily from GitHub.
 
 ---
-
-<a href="https://github.com/FawwazLawal/hellogitty">
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-01-hellogitty-still.webp">
-  <img src="./assets/bands/chapter-01-hellogitty.webp" width="100%" alt="Chapter 01 of 04, HelloGitty. She runs on through an archway of glyphs. Opens the HelloGitty repository.">
-</picture>
-</a>
 
 ### 01 · HelloGitty: the public tool behind the log
 
 <code>PUBLIC</code> **[FawwazLawal/hellogitty](https://github.com/FawwazLawal/hellogitty)**<br>
-<sub>Go · SQLite · Special Licence · <a href="https://github.com/FawwazLawal/hellogitty/releases/latest">v0.2.0 (43)</a>, tag <code>v0.2.43</code>, released 2026-11-07</sub>
+<sub>Go · SQLite · Special Licence · <a href="https://github.com/FawwazLawal/hellogitty/releases/latest">v0.2.0 (47)</a>, tag <code>v0.2.47</code>, released 2026-12-14</sub>
 
 **HelloGitty is a local dashboard for open-source work: every pull request and issue you have
 out on GitHub, sorted by whose move it is, beside the health of the projects you follow.** I
@@ -164,11 +44,6 @@ Proven: it runs, and its tests run before every tagged release ([workflow](https
 Not yet shown: anyone using it but me.
 
 ---
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-02-systems-still.webp">
-  <img src="./assets/bands/chapter-02-systems.webp" width="100%" alt="Chapter 02 of 04, Systems. She works at a curved holographic terminal surrounded by floating code panels.">
-</picture>
 
 ### 02 · Systems: how I work
 
@@ -215,10 +90,129 @@ same file, for gates that cannot fail, and for records claiming more certainty t
 
 ---
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-03-toolkit-still.webp">
-  <img src="./assets/bands/chapter-03-toolkit.webp" width="100%" alt="Chapter 03 of 04, Toolkit. A gloved hand pulls holographic tools out of the air in cyan and violet.">
-</picture>
+### Ops log: my pull requests and issues in other people's projects
+
+<code>GENERATED</code> <sub>rebuilt daily from GitHub's API ·</sub> <code>PUBLIC</code> <sub>each row opens the pull request or issue and its history so far</sub>
+
+**I send fixes upstream, most often to the XRP Ledger and Xahau: their servers, the Java and
+Python client libraries, the XRPL Explorer and the docs. Beyond that: security tooling (OpenCTI,
+MISP, Coraza), impeccable (the design tool I use most), OrcaSlicer, the cboard AAC app, XcodeGen, Meshtastic's web client,
+and Go's `go test` help text.** Open means open: the state column
+comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the maintainers to act on.
+
+<!-- UPSTREAM:START -->
+| State | Pull request |
+|---|---|
+| `MERGED` | [feat: add Payment.deliverMax() for the DeliverMax field](https://github.com/XRPLF/xrpl4j/pull/948)<br><sub>XRPLF/xrpl4j #948 · opened 2026-12-21 · merged 2026-12-21</sub> |
+| `MERGED` | [fix: map ParentBatchID and DeliveredAmount in TransactionMetadata](https://github.com/XRPLF/xrpl4j/pull/947)<br><sub>XRPLF/xrpl4j #947 · opened 2026-12-21 · merged 2026-12-21</sub> |
+| `MERGED` | [fix: accept a hex issuer next to mpt\_issuance\_id in HopType](https://github.com/XRPLF/xrpl4j/pull/949)<br><sub>XRPLF/xrpl4j #949 · opened 2026-12-21 · merged 2026-12-21</sub> |
+| `MERGED` | [fix(backend): iterate not-yet-handled relationships when restoring a cluster (#17347)](https://github.com/OpenCTI-Platform/opencti/pull/20988)<br><sub>OpenCTI-Platform/opencti #20988 · opened 2026-12-10 · merged 2026-12-16</sub> |
+| `MERGED` | [fix!: throw IllegalArgumentException instead of Error in the binary codec](https://github.com/XRPLF/xrpl4j/pull/922)<br><sub>XRPLF/xrpl4j #922 · opened 2026-12-14 · merged 2026-12-15</sub> |
+| `MERGED` | [fix: fail fast on truncated input in BinaryParser.read(int)](https://github.com/XRPLF/xrpl4j/pull/881)<br><sub>XRPLF/xrpl4j #881 · opened 2026-11-11 · merged 2026-12-09</sub> |
+| `MERGED` | [Fix broken links in XLS-85 and XLS-82 feature pages](https://github.com/ripple/opensource.ripple.com/pull/242)<br><sub>ripple/opensource.ripple.com #242 · opened 2026-10-26 · merged 2026-12-08</sub> |
+| `MERGED` | [fix!: throw IllegalArgumentException for reserved VL first byte and encode overflow](https://github.com/XRPLF/xrpl4j/pull/882)<br><sub>XRPLF/xrpl4j #882 · opened 2026-11-18 · merged 2026-12-07</sub> |
+| `MERGED` | [fix: use filament shrinkage on models painted all over with one filament](https://github.com/OrcaSlicer/OrcaSlicer/pull/18065)<br><sub>OrcaSlicer/OrcaSlicer #18065 · opened 2026-12-01 · merged 2026-12-02</sub> |
+| `MERGED` | [fix: stop macOS text replacement rewriting multiline settings fields](https://github.com/OrcaSlicer/OrcaSlicer/pull/17976)<br><sub>OrcaSlicer/OrcaSlicer #17976 · opened 2026-11-28 · merged 2026-11-28</sub> |
+
+<details>
+<summary>Page 2 - pull requests 11 to 20</summary>
+
+| State | Pull request |
+|---|---|
+| `MERGED` | [fix(ui): align info icons in CSV and JSON mapper forms (#19622)](https://github.com/OpenCTI-Platform/opencti/pull/19663)<br><sub>OpenCTI-Platform/opencti #19663 · opened 2026-11-05 · merged 2026-11-18</sub> |
+| `MERGED` | [audit: add RTL checks to Responsive Design dimension](https://github.com/pbakaus/impeccable/pull/1114)<br><sub>pbakaus/impeccable #1114 · opened 2026-10-22 · merged 2026-11-09</sub> |
+| `MERGED` | [fix: correct 2-byte variable-length decode formula in BinaryParser](https://github.com/XRPLF/xrpl4j/pull/858)<br><sub>XRPLF/xrpl4j #858 · opened 2026-10-26 · merged 2026-11-04</sub> |
+| `MERGED` | [fix(ui): align info icon tooltips in user creation form (#19017)](https://github.com/OpenCTI-Platform/opencti/pull/19108)<br><sub>OpenCTI-Platform/opencti #19108 · opened 2026-10-19 · merged 2026-11-04</sub> |
+| `MERGED` | [fix(ui): fix SMTP configuration margin and empty value display (#18931)](https://github.com/OpenCTI-Platform/opencti/pull/19110)<br><sub>OpenCTI-Platform/opencti #19110 · opened 2026-10-20 · merged 2026-10-23</sub> |
+| `MERGED` | [Add Arabic-script specifics to hardening reference (#1009)](https://github.com/pbakaus/impeccable/pull/1084)<br><sub>pbakaus/impeccable #1084 · opened 2026-10-19 · merged 2026-10-21</sub> |
+| `OPEN` | [fix: reject a too-short multi-signing hex in decode](https://github.com/XRPLF/xrpl4j/pull/952)<br><sub>XRPLF/xrpl4j #952 · opened 2026-12-22</sub> |
+| `OPEN` | [fix: remove misleading getDefaultRipple() from TrustLine and account\_lines](https://github.com/Xahau/xahaud/pull/926)<br><sub>Xahau/xahaud #926 · opened 2026-10-27</sub> |
+| `OPEN` | [fix: Handle URIToken in account\_lines marker lookup](https://github.com/Xahau/xahaud/pull/925)<br><sub>Xahau/xahaud #925 · opened 2026-10-27</sub> |
+| `OPEN` | [fix(client-python): log a scheduled run that raised only warnings as a warning (#21191)](https://github.com/OpenCTI-Platform/opencti/pull/21331)<br><sub>OpenCTI-Platform/opencti #21331 · opened 2026-12-21</sub> |
+
+</details>
+
+<details>
+<summary>Page 3 - pull requests 21 to 30</summary>
+
+| State | Pull request |
+|---|---|
+| `OPEN` | [fix: reject a path set that ends before its end marker](https://github.com/XRPLF/xrpl4j/pull/951)<br><sub>XRPLF/xrpl4j #951 · opened 2026-12-21</sub> |
+| `OPEN` | [chore: remove @Beta from AMM, Clawback, DID, Oracle and MPT types](https://github.com/XRPLF/xrpl4j/pull/932)<br><sub>XRPLF/xrpl4j #932 · opened 2026-12-15</sub> |
+| `OPEN` | [fix: Accept \`true\` for the fixed ledger\_entry locators](https://github.com/XRPLF/rpc-spec/pull/42)<br><sub>XRPLF/rpc-spec #42 · opened 2026-12-21</sub> |
+| `OPEN` | [fix: use deterministic parentCloseTime for ClaimReward sfRewardTime](https://github.com/Xahau/xahaud/pull/927)<br><sub>Xahau/xahaud #927 · opened 2026-10-28</sub> |
+| `OPEN` | [fix: reset UNLReport ActiveValidators when the first report is VL-only](https://github.com/Xahau/xahaud/pull/928)<br><sub>Xahau/xahaud #928 · opened 2026-10-28</sub> |
+| `OPEN` | [refactor: share useBoardsFetcher with LoadBoardEditor](https://github.com/cboard-org/cboard/pull/2734)<br><sub>cboard-org/cboard #2734 · opened 2026-12-21</sub> |
+| `OPEN` | [fix: Use underscore in getobject\_Fetch\_Pack\_get category name](https://github.com/XRPLF/xrpld/pull/8720)<br><sub>XRPLF/xrpld #8720 · opened 2026-11-12</sub> |
+| `OPEN` | [refactor: Move generateBlindingFactor() from protocol to test utilities](https://github.com/XRPLF/xrpld/pull/8644)<br><sub>XRPLF/xrpld #8644 · opened 2026-10-27</sub> |
+| `OPEN` | [feat: add AssetScale.ZERO and use it for the AssetScale defaults](https://github.com/XRPLF/xrpl4j/pull/933)<br><sub>XRPLF/xrpl4j #933 · opened 2026-12-15</sub> |
+| `OPEN` | [fix: add missing f-string prefix to five binary codec error messages](https://github.com/XRPLF/xrpl-py/pull/1082)<br><sub>XRPLF/xrpl-py #1082 · opened 2026-11-12</sub> |
+
+</details>
+
+<details>
+<summary>Page 4 - pull requests 31 to 40</summary>
+
+| State | Pull request |
+|---|---|
+| `OPEN` | [feat: Add Wallet.from\_mnemonic() for BIP39 mnemonic-derived wallets](https://github.com/XRPLF/xrpl-py/pull/1069)<br><sub>XRPLF/xrpl-py #1069 · opened 2026-10-26</sub> |
+| `OPEN` | [refactor: Skip transaction serialization on dry runs](https://github.com/XRPLF/xrpld/pull/8922)<br><sub>XRPLF/xrpld #8922 · opened 2026-12-14</sub> |
+| `OPEN` | [fix: \[api\] return proper REST response from auth key pin endpoint](https://github.com/MISP/MISP/pull/11222)<br><sub>MISP/MISP #11222 · opened 2026-10-20</sub> |
+| `OPEN` | [FIX: All Plates Stats missing when a plate has only unprintable objects](https://github.com/bambulab/BambuStudio/pull/13385)<br><sub>bambulab/BambuStudio #13385 · opened 2026-11-28</sub> |
+| `OPEN` | [cmd/go: clarify test cache behavior for file metadata](https://github.com/golang/go/pull/82377)<br><sub>golang/go #82377 · opened 2026-10-20</sub> |
+| `OPEN` | [Enforce the 128 KB emoji size limit in slack-gif-creator validate\_gif](https://github.com/anthropics/skills/pull/2174)<br><sub>anthropics/skills #2174 · opened 2026-11-10</sub> |
+| `OPEN` | [fix: Show the Payment Channels row on the account page](https://github.com/ripple/explorer/pull/1386)<br><sub>ripple/explorer #1386 · opened 2026-11-08</sub> |
+| `OPEN` | [fix: Skip fee subtraction for sponsor-paid escrow transactions](https://github.com/ripple/explorer/pull/1383)<br><sub>ripple/explorer #1383 · opened 2026-10-26</sub> |
+| `OPEN` | [fix: guard against duplicate-id responses in WebSocket handler](https://github.com/XRPLF/xrpl-py/pull/1070)<br><sub>XRPLF/xrpl-py #1070 · opened 2026-10-27</sub> |
+| `CLOSED` | [fix: keep type and type\_hex on PathStep and ignore them in the binary codec](https://github.com/XRPLF/xrpl4j/pull/946)<br><sub>XRPLF/xrpl4j #946 · opened 2026-12-21 · closed without merging</sub> |
+
+</details>
+
+<details>
+<summary>Page 5 - pull requests 41 to 48</summary>
+
+| State | Pull request |
+|---|---|
+| `CLOSED` | [docs: document skip/skipAfter limitations under multiphase evaluation (#804)](https://github.com/corazawaf/coraza/pull/1785)<br><sub>corazawaf/coraza #1785 · opened 2026-10-19 · closed without merging</sub> |
+| `CLOSED` | [refactor: Pass TMTransaction by pointer in Overlay::relay](https://github.com/XRPLF/xrpld/pull/8731)<br><sub>XRPLF/xrpld #8731 · opened 2026-11-17 · closed without merging</sub> |
+| `CLOSED` | [Warn on unrecognized keys in target dictionaries](https://github.com/yonaskolb/XcodeGen/pull/1660)<br><sub>yonaskolb/XcodeGen #1660 · opened 2026-10-23 · closed without merging</sub> |
+| `CLOSED` | [feat(chat): auto-favorite nodes on direct message](https://github.com/meshtastic/web/pull/1491)<br><sub>meshtastic/web #1491 · opened 2026-10-27 · closed without merging</sub> |
+| `CLOSED` | [fix(ui): separate indicator list column values in the Knowledge tab (#18163)](https://github.com/OpenCTI-Platform/opencti/pull/19154)<br><sub>OpenCTI-Platform/opencti #19154 · opened 2026-10-21 · closed without merging</sub> |
+| `CLOSED` | [fix: Skip marker transaction in accountTxPage instead of dropping it](https://github.com/Xahau/xahaud/pull/920)<br><sub>Xahau/xahaud #920 · opened 2026-10-26 · closed without merging</sub> |
+| `CLOSED` | [test: port PySpark Catalog.listFunctions doctest](https://github.com/lakehq/sail/pull/2821)<br><sub>lakehq/sail #2821 · opened 2026-10-21 · closed without merging</sub> |
+| `CLOSED` | [Fix Accept-Encoding quality parameter handling for gzip](https://github.com/hapifhir/hapi-fhir/pull/8530)<br><sub>hapifhir/hapi-fhir #8530 · opened 2026-10-20 · closed without merging</sub> |
+
+</details>
+
+| State | Issue |
+|---|---|
+| `REPORTED` | [Archived tasks table: a long archive error is cut off in the State column](https://github.com/BaaRai/ARTEX/issues/1916)<br><sub>BaaRai/ARTEX #1916 · opened 2026-12-21 · open · fix PR #1922 open</sub> |
+| `REPORTED` | [README Setup steps only work on Windows](https://github.com/ephemeralwx/VisioALS/issues/1)<br><sub>ephemeralwx/VisioALS #1 · opened 2026-12-21 · open</sub> |
+| `REPORTED` | [Binary codec throws \`java.lang.Error\` instead of exceptions (\`BinaryParser.readFieldHeader\`, \`AmountType.assertIouIsValid\`)](https://github.com/XRPLF/xrpl4j/issues/883)<br><sub>XRPLF/xrpl4j #883 · opened 2026-11-25 · closed 2026-12-15 as completed · fix PR #922 merged</sub> |
+| `REPORTED` | [Selector / MultiSelector: empty-search message inside \`role="listbox"\` fails axe \`aria-required-children\` (critical)](https://github.com/meta/astryx/issues/13842)<br><sub>meta/astryx #13842 · opened 2026-11-26 · closed 2026-11-27 as completed · fix PR #12087 merged</sub> |
+| `REPORTED` | [\[Feature\] audit: flag physical CSS properties on RTL pages](https://github.com/pbakaus/impeccable/issues/1113)<br><sub>pbakaus/impeccable #1113 · opened 2026-10-22 · closed 2026-11-09 as completed · fix PR #1114 merged</sub> |
+| `REPORTED` | [CI example runs \`--lint\` on an unformatted codebase (exits 1 on first run)](https://github.com/nicklockwood/SwiftFormat/issues/2782)<br><sub>nicklockwood/SwiftFormat #2782 · opened 2026-10-19 · closed 2026-10-23 as not planned · fix PR #2783 closed without merging</sub> |
+| `REPORTED` | [\`--help\` omits \`context\` and other routed commands while listing \`telemetry\`](https://github.com/pbakaus/impeccable/issues/1085)<br><sub>pbakaus/impeccable #1085 · opened 2026-10-19 · closed 2026-10-20 as not planned</sub> |
+<!-- UPSTREAM:END -->
+
+<details>
+<summary><b>Field notes: what each merged change does</b></summary>
+
+- **impeccable** · [Add Arabic-script specifics to hardening reference](https://github.com/pbakaus/impeccable/pull/1084). Merged: the hardening guide now covers Arabic-script text: keep zero-width non-joiners, handle the Persian and Arabic forms of Yeh and Kaf, and format digits and calendars by locale.
+- **impeccable** · [audit: add RTL checks to Responsive Design dimension](https://github.com/pbakaus/impeccable/pull/1114). Merged: the audit's responsive score now includes right-to-left checks: on pages declared RTL, physical CSS such as `margin-left` becomes something to verify in the render, with the cases where it is still correct.
+- **OpenCTI** · [Fix SMTP configuration margin and empty value display](https://github.com/OpenCTI-Platform/opencti/pull/19110). Merged: an empty setting shows the platform's plain dash instead of a dash in a chip.
+- **OpenCTI** · [Align info icon tooltips in user creation form](https://github.com/OpenCTI-Platform/opencti/pull/19108). Merged: on the user creation form the info icons now sit level with their labels, 4px from the text; on the Confidences tab the icon now sits level with its label; in the user sidebar the icons, which sat flush against their text, are now 4px from it.
+- **OpenCTI** · [Align info icons in CSV and JSON mapper forms](https://github.com/OpenCTI-Platform/opencti/pull/19663). Merged: seven misplaced icons and gaps across the CSV and JSON mapper forms are fixed: each info icon lines up with the label or field it explains, the CSV separator options get room below their label, and each JSON attribute's settings icon is level with its JSON Path input.
+- **xrpl4j** · [Correct 2-byte variable-length decode formula in BinaryParser](https://github.com/XRPLF/xrpl4j/pull/858). Merged: the Java library's binary codec now decodes field lengths of 193 to 12,480 bytes correctly, which it had been reading 12,242 too low.
+- **OrcaSlicer** · [Stop macOS text replacement rewriting multiline settings fields](https://github.com/OrcaSlicer/OrcaSlicer/pull/17976). Merged: on a Mac with a system text replacement such as `<=` to `≤`, showing a multiline settings field no longer rewrites its text, so stock start G-code that uses `<=` still slices.
+
+</details>
+
+<!-- UPSTREAM_CAPTION:START -->
+<sub><code>GENERATED</code> 2026-12-21 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 16 merged · 23 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<!-- UPSTREAM_CAPTION:END -->
+
+---
 
 ### 03 · Toolkit: what I work with
 
@@ -230,7 +224,7 @@ same file, for gates that cannot fail, and for records claiming more certainty t
 - **Languages:** Go · Swift · Python · Kotlin
 - **Apple:** SwiftUI · Xcode
 - **Delivery:** Docker · GitHub Actions
-- **XRP Ledger and Xahau projects I contribute to:** rippled · xahaud · xrpl4j · xrpl-py · XRPL Explorer (server, client library, explorer and documentation fixes)
+- **XRP Ledger and Xahau projects I contribute to:** xrpld (formerly rippled) · xahaud · xrpl4j · xrpl-py · XRPL Explorer (server, client library, explorer and documentation fixes)
 - **Security tools I contribute to:** OpenCTI · MISP · Coraza (interface, API and documentation fixes)
 - **Background:** B.S. Cybersecurity · B.S. Electrical Engineering (in progress)
 - **Certifications:** Security+ · CySA+ · PenTest+ · Associate of ISC2
@@ -239,13 +233,13 @@ same file, for gates that cannot fail, and for records claiming more certainty t
 
 Everything that moves or updates comes from a script in [gen/](./gen); only the source
 footage, three Google Flow clips, is not committed. The [daily workflow](./.github/workflows/stats.yml)
-refreshes the numbers and the ops log. Every band has a reduced-motion still.
+refreshes the numbers and the ops log.
 
 ```mermaid
 flowchart TD
   F["Footage generated with Google Flow<br/>(not committed)"] --> A["gen/ascii_film.py<br/>every frame in 0/1 glyphs"]
   A --> T["gen/title_cards.py<br/>titles, cursor, loops, stills"]
-  T --> B["Opening film and chapter bands"]
+  T --> B["The film"]
   S["App captures"] --> W["gen/work_shots.py<br/>framing, location blur"]
   W --> P["Screenshots"]
   G["GitHub's API"] --> C["gen/stats_cards.py<br/>daily at 06:17 UTC"]
@@ -255,11 +249,6 @@ flowchart TD
 </details>
 
 ---
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/bands/chapter-04-exit-still.webp">
-  <img src="./assets/bands/chapter-04-exit.webp" width="100%" alt="Chapter 04 of 04, Exit. She walks a corridor of falling binary towards a white gateway and steps through into light.">
-</picture>
 
 ### 04 · Exit: check the record
 
@@ -271,9 +260,7 @@ flowchart TD
 - **Run it.** [HelloGitty](https://github.com/FawwazLawal/hellogitty) installs with one `go install` and runs on your machine.
 - **Follow it upstream.** [My pull requests to other people's projects](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AFawwazLawal+-user%3AFawwazLawal&type=pullrequests&s=created&o=desc), live on GitHub, newest first, closed ones included.
 - **Read the code.** My [public repositories, with forks hidden](https://github.com/FawwazLawal?tab=repositories&type=source).
-
-i do because of those who have done for me.
-- **Watch the whole shot.** [The uncut 15.7-second film](./assets/bands/film.webp) (4 MB); the top of the page runs a 4.7-second cut.
+- **Watch the whole shot.** [The uncut 15.7-second film](./assets/bands/film.webp) (4 MB), every frame redrawn in 0/1 glyphs.
 
 </details>
 

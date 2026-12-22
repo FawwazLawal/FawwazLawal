@@ -26,8 +26,9 @@ ROOT = os.path.dirname(HERE)
 LOGIN = os.environ.get("LOGIN", "FawwazLawal")
 
 PR_QUERY = """
-query($q: String!) {
-  search(query: $q, type: ISSUE, first: 50) {
+query($q: String!, $after: String) {
+  search(query: $q, type: ISSUE, first: 50, after: $after) {
+    pageInfo { hasNextPage endCursor }
     nodes {
       ... on PullRequest {
         title url number state merged mergedAt createdAt closedAt updatedAt
@@ -39,14 +40,30 @@ query($q: String!) {
 }
 """
 
+# GitHub fails the search ("Something went wrong") when one query asks for both
+# closedByPullRequestsReferences and timelineItems, so they are fetched separately.
 ISSUE_QUERY = """
-query($q: String!) {
-  search(query: $q, type: ISSUE, first: 50) {
+query($q: String!, $after: String) {
+  search(query: $q, type: ISSUE, first: 50, after: $after) {
+    pageInfo { hasNextPage endCursor }
     nodes {
       ... on Issue {
         title url number state stateReason createdAt closedAt updatedAt
         repository { nameWithOwner }
         closedByPullRequestsReferences(first: 5, includeClosedPrs: true) { nodes { number state merged } }
+      }
+    }
+  }
+}
+"""
+
+ISSUE_REFS_QUERY = """
+query($q: String!, $after: String) {
+  search(query: $q, type: ISSUE, first: 50, after: $after) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      ... on Issue {
+        url
         timelineItems(itemTypes: [CROSS_REFERENCED_EVENT], first: 20) {
           nodes { ... on CrossReferencedEvent { source { ... on PullRequest {
             number state merged repository { nameWithOwner } } } } }
@@ -91,14 +108,29 @@ def graphql(query, variables):
     return out["data"]
 
 
+def search_all(query, q):
+    """Every node of a search, following the cursor past the 50-node page."""
+    nodes, after = [], None
+    while True:
+        page = graphql(query, {"q": q, "after": after})["search"]
+        nodes += [n for n in page["nodes"] if n]
+        if not page["pageInfo"]["hasNextPage"]:
+            return nodes
+        after = page["pageInfo"]["endCursor"]
+
+
 def fetch_prs():
     q = f"is:pr is:public author:{LOGIN} -user:{LOGIN} sort:created-desc"
-    return [n for n in graphql(PR_QUERY, {"q": q})["search"]["nodes"] if n]
+    return search_all(PR_QUERY, q)
 
 
 def fetch_issues():
     q = f"is:issue is:public author:{LOGIN} -user:{LOGIN} sort:created-desc"
-    return [n for n in graphql(ISSUE_QUERY, {"q": q})["search"]["nodes"] if n]
+    issues = search_all(ISSUE_QUERY, q)
+    refs = {n["url"]: n["timelineItems"] for n in search_all(ISSUE_REFS_QUERY, q)}
+    for i in issues:
+        i["timelineItems"] = refs.get(i["url"], {"nodes": []})
+    return issues
 
 
 def pr_state(p):
