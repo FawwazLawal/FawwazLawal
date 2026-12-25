@@ -127,8 +127,8 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 | `MERGED` | [fix(ui): align info icon tooltips in user creation form (#19017)](https://github.com/OpenCTI-Platform/opencti/pull/19108)<br><sub>OpenCTI-Platform/opencti #19108 · opened 2026-10-19 · merged 2026-11-04</sub> |
 | `MERGED` | [fix(ui): fix SMTP configuration margin and empty value display (#18931)](https://github.com/OpenCTI-Platform/opencti/pull/19110)<br><sub>OpenCTI-Platform/opencti #19110 · opened 2026-10-20 · merged 2026-10-23</sub> |
 | `MERGED` | [Add Arabic-script specifics to hardening reference (#1009)](https://github.com/pbakaus/impeccable/pull/1084)<br><sub>pbakaus/impeccable #1084 · opened 2026-10-19 · merged 2026-10-21</sub> |
+| `OPEN` | [fix: Keep ledger fields in \`ledger\_entry\` error responses](https://github.com/XRPLF/clio/pull/3353)<br><sub>XRPLF/clio #3353 · opened 2026-12-23</sub> |
 | `OPEN` | [fix(frontend): keep tooltips closed when focus returns to their trigger (#18929)](https://github.com/OpenCTI-Platform/opencti/pull/21350)<br><sub>OpenCTI-Platform/opencti #21350 · opened 2026-12-23</sub> |
-| `OPEN` | [fix!: validate MpTokenMetadata length and hex encoding through Metadata](https://github.com/XRPLF/xrpl4j/pull/956)<br><sub>XRPLF/xrpl4j #956 · opened 2026-12-23</sub> |
 
 </details>
 
@@ -137,7 +137,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 | State | Pull request |
 |---|---|
-| `OPEN` | [fix: Keep ledger fields in \`ledger\_entry\` error responses](https://github.com/XRPLF/clio/pull/3353)<br><sub>XRPLF/clio #3353 · opened 2026-12-23</sub> |
+| `OPEN` | [fix!: validate MpTokenMetadata length and hex encoding through Metadata](https://github.com/XRPLF/xrpl4j/pull/956)<br><sub>XRPLF/xrpl4j #956 · opened 2026-12-23</sub> |
 | `OPEN` | [refactor: move the math helpers from FeeUtils to MathUtils](https://github.com/XRPLF/xrpl4j/pull/955)<br><sub>XRPLF/xrpl4j #955 · opened 2026-12-23</sub> |
 | `OPEN` | [fix: Use underscore in getobject\_Fetch\_Pack\_get category name](https://github.com/XRPLF/xrpld/pull/8720)<br><sub>XRPLF/xrpld #8720 · opened 2026-11-12</sub> |
 | `OPEN` | [fix(site): Parse Markdown inside \`\<details\>\` blocks](https://github.com/XRPLF/XRPL-Standards/pull/816)<br><sub>XRPLF/XRPL-Standards #816 · opened 2026-12-23</sub> |
@@ -231,7 +231,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 </details>
 
 <!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2026-12-24 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 18 merged · 26 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<sub><code>GENERATED</code> 2026-12-25 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 18 merged · 26 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
 <!-- UPSTREAM_CAPTION:END -->
 
 ---
