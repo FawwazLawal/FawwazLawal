@@ -103,6 +103,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 <!-- UPSTREAM:START -->
 | State | Pull request |
 |---|---|
+| `MERGED` | [fix: use deterministic parentCloseTime for ClaimReward sfRewardTime](https://github.com/Xahau/xahaud/pull/927)<br><sub>Xahau/xahaud #927 · opened 2026-10-28 · merged 2026-12-27</sub> |
 | `MERGED` | [fix(client-python): log a scheduled run that raised only warnings as a warning (#21191)](https://github.com/OpenCTI-Platform/opencti/pull/21331)<br><sub>OpenCTI-Platform/opencti #21331 · opened 2026-12-21 · merged 2026-12-23</sub> |
 | `MERGED` | [refactor: share useBoardsFetcher with LoadBoardEditor](https://github.com/cboard-org/cboard/pull/2734)<br><sub>cboard-org/cboard #2734 · opened 2026-12-21 · merged 2026-12-23</sub> |
 | `MERGED` | [feat: add Payment.deliverMax() for the DeliverMax field](https://github.com/XRPLF/xrpl4j/pull/948)<br><sub>XRPLF/xrpl4j #948 · opened 2026-12-21 · merged 2026-12-21</sub> |
@@ -112,13 +113,13 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 | `MERGED` | [fix!: throw IllegalArgumentException instead of Error in the binary codec](https://github.com/XRPLF/xrpl4j/pull/922)<br><sub>XRPLF/xrpl4j #922 · opened 2026-12-14 · merged 2026-12-15</sub> |
 | `MERGED` | [fix: fail fast on truncated input in BinaryParser.read(int)](https://github.com/XRPLF/xrpl4j/pull/881)<br><sub>XRPLF/xrpl4j #881 · opened 2026-11-11 · merged 2026-12-09</sub> |
 | `MERGED` | [Fix broken links in XLS-85 and XLS-82 feature pages](https://github.com/ripple/opensource.ripple.com/pull/242)<br><sub>ripple/opensource.ripple.com #242 · opened 2026-10-26 · merged 2026-12-08</sub> |
-| `MERGED` | [fix!: throw IllegalArgumentException for reserved VL first byte and encode overflow](https://github.com/XRPLF/xrpl4j/pull/882)<br><sub>XRPLF/xrpl4j #882 · opened 2026-11-18 · merged 2026-12-07</sub> |
 
 <details>
 <summary>Page 2 - pull requests 11 to 20</summary>
 
 | State | Pull request |
 |---|---|
+| `MERGED` | [fix!: throw IllegalArgumentException for reserved VL first byte and encode overflow](https://github.com/XRPLF/xrpl4j/pull/882)<br><sub>XRPLF/xrpl4j #882 · opened 2026-11-18 · merged 2026-12-07</sub> |
 | `MERGED` | [fix: use filament shrinkage on models painted all over with one filament](https://github.com/OrcaSlicer/OrcaSlicer/pull/18065)<br><sub>OrcaSlicer/OrcaSlicer #18065 · opened 2026-12-01 · merged 2026-12-02</sub> |
 | `MERGED` | [fix: stop macOS text replacement rewriting multiline settings fields](https://github.com/OrcaSlicer/OrcaSlicer/pull/17976)<br><sub>OrcaSlicer/OrcaSlicer #17976 · opened 2026-11-28 · merged 2026-11-28</sub> |
 | `MERGED` | [fix(ui): align info icons in CSV and JSON mapper forms (#19622)](https://github.com/OpenCTI-Platform/opencti/pull/19663)<br><sub>OpenCTI-Platform/opencti #19663 · opened 2026-11-05 · merged 2026-11-18</sub> |
@@ -128,7 +129,6 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 | `MERGED` | [fix(ui): fix SMTP configuration margin and empty value display (#18931)](https://github.com/OpenCTI-Platform/opencti/pull/19110)<br><sub>OpenCTI-Platform/opencti #19110 · opened 2026-10-20 · merged 2026-10-23</sub> |
 | `MERGED` | [Add Arabic-script specifics to hardening reference (#1009)](https://github.com/pbakaus/impeccable/pull/1084)<br><sub>pbakaus/impeccable #1084 · opened 2026-10-19 · merged 2026-10-21</sub> |
 | `OPEN` | [feat: add EcDsaSignature.canonicalize for high-S signatures](https://github.com/XRPLF/xrpl4j/pull/958)<br><sub>XRPLF/xrpl4j #958 · opened 2026-12-26</sub> |
-| `OPEN` | [fix(backend): restore a deleted entity that has a workflow or is in a PIR (#21164)](https://github.com/OpenCTI-Platform/opencti/pull/21423)<br><sub>OpenCTI-Platform/opencti #21423 · opened 2026-12-26</sub> |
 
 </details>
 
@@ -137,7 +137,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 | State | Pull request |
 |---|---|
-| `OPEN` | [fix: use deterministic parentCloseTime for ClaimReward sfRewardTime](https://github.com/Xahau/xahaud/pull/927)<br><sub>Xahau/xahaud #927 · opened 2026-10-28</sub> |
+| `OPEN` | [fix(backend): restore a deleted entity that has a workflow or is in a PIR (#21164)](https://github.com/OpenCTI-Platform/opencti/pull/21423)<br><sub>OpenCTI-Platform/opencti #21423 · opened 2026-12-26</sub> |
 | `OPEN` | [feat: add amount, destination and expiration to NfTokenMint](https://github.com/XRPLF/xrpl4j/pull/957)<br><sub>XRPLF/xrpl4j #957 · opened 2026-12-26</sub> |
 | `OPEN` | [fix: Keep ledger fields in \`ledger\_entry\` error responses](https://github.com/XRPLF/clio/pull/3353)<br><sub>XRPLF/clio #3353 · opened 2026-12-23</sub> |
 | `OPEN` | [fix(frontend): keep tooltips closed when focus returns to their trigger (#18929)](https://github.com/OpenCTI-Platform/opencti/pull/21350)<br><sub>OpenCTI-Platform/opencti #21350 · opened 2026-12-23</sub> |
@@ -207,7 +207,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 | `REPORTED` | [Binary codec throws \`java.lang.Error\` instead of exceptions (\`BinaryParser.readFieldHeader\`, \`AmountType.assertIouIsValid\`)](https://github.com/XRPLF/xrpl4j/issues/883)<br><sub>XRPLF/xrpl4j #883 · opened 2026-11-25 · closed 2026-12-15 as completed · fix PR #922 merged</sub> |
 | `REPORTED` | [Selector / MultiSelector: empty-search message inside \`role="listbox"\` fails axe \`aria-required-children\` (critical)](https://github.com/meta/astryx/issues/13842)<br><sub>meta/astryx #13842 · opened 2026-11-26 · closed 2026-11-27 as completed · fix PR #12087 merged</sub> |
 | `REPORTED` | [\[Feature\] audit: flag physical CSS properties on RTL pages](https://github.com/pbakaus/impeccable/issues/1113)<br><sub>pbakaus/impeccable #1113 · opened 2026-10-22 · closed 2026-11-09 as completed · fix PR #1114 merged</sub> |
-| `REPORTED` | [CI example runs \`--lint\` on an unformatted codebase (exits 1 on first run)](https://github.com/nicklockwood/SwiftFormat/issues/2782)<br><sub>nicklockwood/SwiftFormat #2782 · opened 2026-10-19 · closed 2026-10-23 as not planned · fix PR #2783 closed without merging</sub> |
+| `REPORTED` | [CI example runs \`--lint\` on an unformatted codebase (exits 1 on first run)](https://github.com/swiftformat/SwiftFormat/issues/2782)<br><sub>swiftformat/SwiftFormat #2782 · opened 2026-10-19 · closed 2026-10-23 as not planned · fix PR #2783 closed without merging</sub> |
 | `REPORTED` | [\`--help\` omits \`context\` and other routed commands while listing \`telemetry\`](https://github.com/pbakaus/impeccable/issues/1085)<br><sub>pbakaus/impeccable #1085 · opened 2026-10-19 · closed 2026-10-20 as not planned</sub> |
 <!-- UPSTREAM:END -->
 
@@ -234,7 +234,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 </details>
 
 <!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2026-12-26 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 18 merged · 29 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<sub><code>GENERATED</code> 2026-12-27 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 19 merged · 28 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
 <!-- UPSTREAM_CAPTION:END -->
 
 ---
