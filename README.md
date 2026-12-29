@@ -128,7 +128,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 | `MERGED` | [fix(ui): align info icon tooltips in user creation form (#19017)](https://github.com/OpenCTI-Platform/opencti/pull/19108)<br><sub>OpenCTI-Platform/opencti #19108 · opened 2026-10-19 · merged 2026-11-04</sub> |
 | `MERGED` | [fix(ui): fix SMTP configuration margin and empty value display (#18931)](https://github.com/OpenCTI-Platform/opencti/pull/19110)<br><sub>OpenCTI-Platform/opencti #19110 · opened 2026-10-20 · merged 2026-10-23</sub> |
 | `MERGED` | [Add Arabic-script specifics to hardening reference (#1009)](https://github.com/pbakaus/impeccable/pull/1084)<br><sub>pbakaus/impeccable #1084 · opened 2026-10-19 · merged 2026-10-21</sub> |
-| `OPEN` | [fix: remove misleading getDefaultRipple() from TrustLine and account\_lines](https://github.com/Xahau/xahaud/pull/926)<br><sub>Xahau/xahaud #926 · opened 2026-10-27</sub> |
+| `OPEN` | [pyln-testing: read flags and length separately in GossipStore](https://github.com/ElementsProject/lightning/pull/9881)<br><sub>ElementsProject/lightning #9881 · opened 2026-12-28</sub> |
 
 </details>
 
@@ -137,12 +137,12 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 | State | Pull request |
 |---|---|
+| `OPEN` | [fix: remove misleading getDefaultRipple() from TrustLine and account\_lines](https://github.com/Xahau/xahaud/pull/926)<br><sub>Xahau/xahaud #926 · opened 2026-10-27</sub> |
 | `OPEN` | [feat(falco-talon)!: set a restricted container securityContext by default](https://github.com/falcosecurity/charts/pull/1107)<br><sub>falcosecurity/charts #1107 · opened 2026-12-28</sub> |
 | `OPEN` | [fix: reset UNLReport ActiveValidators when the first report is VL-only](https://github.com/Xahau/xahaud/pull/928)<br><sub>Xahau/xahaud #928 · opened 2026-10-28</sub> |
 | `OPEN` | [fix: return an error for a stale marker in account\_namespace](https://github.com/Xahau/xahaud/pull/1025)<br><sub>Xahau/xahaud #1025 · opened 2026-12-28</sub> |
 | `OPEN` | [fix: handle URIToken, Cron and Oracle in account\_lines marker lookup](https://github.com/Xahau/xahaud/pull/925)<br><sub>Xahau/xahaud #925 · opened 2026-10-27</sub> |
 | `OPEN` | [Add the missing transaction types to the Deposit Authorization table](https://github.com/XRPLF/xrpl-dev-portal/pull/4205)<br><sub>XRPLF/xrpl-dev-portal #4205 · opened 2026-12-28</sub> |
-| `OPEN` | [pyln-testing: read flags and length separately in GossipStore](https://github.com/ElementsProject/lightning/pull/9881)<br><sub>ElementsProject/lightning #9881 · opened 2026-12-28</sub> |
 | `OPEN` | [Wait for validation in two JavaScript code samples](https://github.com/XRPLF/xrpl-dev-portal/pull/4204)<br><sub>XRPLF/xrpl-dev-portal #4204 · opened 2026-12-28</sub> |
 | `OPEN` | [fix: Always report the clawback and disallow-incoming flags in \`account\_info\`](https://github.com/XRPLF/clio/pull/3370)<br><sub>XRPLF/clio #3370 · opened 2026-12-28</sub> |
 | `OPEN` | [feat: add EcDsaSignature.canonicalize for high-S signatures](https://github.com/XRPLF/xrpl4j/pull/958)<br><sub>XRPLF/xrpl4j #958 · opened 2026-12-26</sub> |
@@ -248,7 +248,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 </details>
 
 <!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2026-12-28 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 19 merged · 34 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<sub><code>GENERATED</code> 2026-12-29 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 19 merged · 34 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
 <!-- UPSTREAM_CAPTION:END -->
 
 ---
