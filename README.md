@@ -30,6 +30,8 @@ If I had unlimited resources, I would send drones and humanoid robots to Mars to
 
 <sub><code>PUBLIC</code> every change is linked. Counts read 2026-12-29; downloads are not people.</sub>
 
+**Security report:** ARTEX, an open-source penetration testing tool, forwarded traffic to any destination for clients that sent no credentials to its recording proxy. [I reported it privately](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-vcfv-5j6m-83fp). The maintainers published it on 2026-12-30, rated it moderate, and list it as fixed in v0.7.3.
+
 ### Five changes, up close
 
 <details>
