@@ -1,9 +1,13 @@
 <!-- Tier 3, art-directed (docs/design/adr-readme-design-language.md). The film comes from gen/title_cards.py.
-The UPSTREAM and UPSTREAM_CAPTION blocks are rewritten daily by gen/stats_cards.py: change the generator, not the block. -->
+The GLANCE, UPSTREAM and UPSTREAM_CAPTION blocks are rewritten daily by gen/stats_cards.py: change the generator, not the block. -->
 
 # Fawwaz Lawal
 
-**I build software that runs hardware: field operations, drones, and engineering tools. I also send fixes to open-source projects, most often the XRP Ledger.**
+**I fix correctness and reliability bugs in open-source software, from threat intelligence and ledger infrastructure to 3D printing and assistive communication.**
+
+<!-- GLANCE:START -->
+<code>GENERATED</code> 2026-12-30 · **19** pull requests merged in **7** projects I don't own, more than one in **4** of them. My goal is **200**.
+<!-- GLANCE:END -->
 
 <code>STATED</code> <sub>my North Star</sub>
 
@@ -11,82 +15,63 @@ If I had unlimited resources, I would send drones and humanoid robots to Mars to
 
 <sub><code>PUBLIC</code> one click to check · <code>GENERATED</code> written daily from GitHub's API by a script in this repository, and dated · <code>STATED</code> my word, dated where it changes</sub>
 
-### Now building
-
-<code>PUBLIC</code> <sub>each line opens the code or the record</sub>
-
-- **[HelloGitty](https://github.com/FawwazLawal/hellogitty)**: a local dashboard that sorts every pull request and issue I have open on GitHub by whose move it is. Go and SQLite; one `go install`.
-- **[HelloGitty for Chrome](https://github.com/FawwazLawal/Hello_Gitty_Ext)**: the same board as a Chrome extension, its classifier compiled to WebAssembly from HelloGitty's own code. Builds from source; not yet on the Chrome Web Store.
-- **[Fixes to the XRP Ledger's servers and client libraries](#ops-log-my-pull-requests-and-issues-in-other-peoples-projects)**: the ops log below, rebuilt daily from GitHub.
-
 ---
 
-### 01 · HelloGitty: the public tool behind the log
+### Where the work goes
 
-<code>PUBLIC</code> **[FawwazLawal/hellogitty](https://github.com/FawwazLawal/hellogitty)**<br>
-<sub>Go · SQLite · Special Licence · <a href="https://github.com/FawwazLawal/hellogitty/releases/latest">v0.2.0 (47)</a>, tag <code>v0.2.47</code>, released 2026-12-14</sub>
+| Project | What I changed |
+|---|---|
+| **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)**<br>Threat intelligence platform. [France's cybersecurity agency](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/cyber-threat-intelligence-tool-endorsed-anssi) helped develop it (2022 report). | [Imports with only warnings no longer count as failed](https://github.com/OpenCTI-Platform/opencti/pull/21331). Released. |
+| **[xrpl4j](https://github.com/XRPLF/xrpl4j)**<br>Java library for apps on the XRP Ledger, a public blockchain. [Listed in its docs](https://xrpl.org/docs/references/client-libraries). | [Long fields are read at the right length](https://github.com/XRPLF/xrpl4j/pull/858). Released. |
+| **[Xahau](https://github.com/Xahau/xahaud)**<br>Server software for Xahau, a public blockchain built on XRP Ledger technology. | [Every server will record the same reward time](https://github.com/Xahau/xahaud/pull/927). Merged; unreleased, off until validators vote. |
+| **[OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)**<br>Turns 3D models into printer instructions. [Over 10 million release downloads](https://github.com/OrcaSlicer/OrcaSlicer/releases). | [Size correction works on fully painted models](https://github.com/OrcaSlicer/OrcaSlicer/pull/18065). Released. |
+| **[Cboard](https://github.com/cboard-org/cboard)**<br>Helps people with speech and language impairments communicate. [Supported by UNICEF's Innovation Fund](https://www.unicef.org/innovation/stories/giving-every-child-voice-aac-technology). | [Two board screens share one safer loader](https://github.com/cboard-org/cboard/pull/2734). Merged; unreleased. |
+| **[Impeccable](https://github.com/pbakaus/impeccable)**<br>Design checks for AI coding agents. [About 2 million npm downloads in the last month](https://www.npmjs.com/package/impeccable). | Guidance for [Arabic-script text](https://github.com/pbakaus/impeccable/pull/1084) and [right-to-left pages](https://github.com/pbakaus/impeccable/pull/1114). Released. |
 
-**HelloGitty is a local dashboard for open-source work: every pull request and issue you have
-out on GitHub, sorted by whose move it is, beside the health of the projects you follow.** I
-built it to run the work in the ops log, and it's the one project on this page you can install
-and check for yourself. It polls GitHub hourly into SQLite and serves a self-contained page on `localhost`: no build
-step, no CDN, and it works offline.
+<sub><code>PUBLIC</code> every change is linked. Counts read 2026-12-29; downloads are not people.</sub>
 
-<img src="./assets/work/hellogitty-split.webp" width="100%" alt="HelloGitty on localhost, split on a diagonal: dark mode on the left, light mode on the right, each half labelled on a tab above it. Counts from 2026-11-10. The top tiles read 9 needs you, 18 open pull requests, 84 repositories and 4,209 API calls left this hour. The pipeline panel counts 26 opened, 18 open, 5 merged and 3 closed, a 62 percent merge rate. Your work lists 9 items that need you; the four in view are your move: two xrpl-py pull requests whose branches are behind main, a Meshtastic web pull request failing its Vercel check, and a rippled pull request behind develop. The tracked repositories table shows corazawaf/coraza, golang/go, hapifhir/hapi-fhir, lakehq/sail, meshery/meshery, MISP/MISP and OpenCTI-Platform/opencti, all passing the gate. Conversations reads: no conversations need you right now.">
-<p align="center"><sub><i>My own instance, a dev build labelled v0.2.0 (41), in both of its themes. Its pipeline counts, from 2026-11-10: 26 opened, 18 open, 5 merged, 3 closed.</i></sub></p>
-
-```sh
-go install github.com/FawwazLawal/hellogitty/cmd/hellogitty@latest
-```
-
-**Status:** public; needs Go 1.26+ and a GitHub token ([quick start](https://github.com/FawwazLawal/hellogitty#quick-start)).
-Proven: it runs, and its tests run before every tagged release ([workflow](https://github.com/FawwazLawal/hellogitty/blob/main/.github/workflows/release.yml)).
-Not yet shown: anyone using it but me.
-
----
-
-### 02 · Systems: how I work
-
-<code>STATED</code> <sub>from my own build notes ·</sub> <code>PUBLIC</code> <sub>one pull request and one command you can run</sub>
+### Five changes, up close
 
 <details>
-<summary><b>Open: five habits, with one public trace</b></summary>
+<summary><b>xrpl4j</b>: long fields were misread</summary>
 
-**A check that cannot go red is not a check.** A mutation test of mine passed a test that
-never ran against the mutant: `go test` without `-count=1` can replay a cached result. I now
-watch a check fail against the broken state before I trust it to pass.
-[My Go pull request](https://github.com/golang/go/pull/82377) is the public trace.
-
-**Detectors stop defect classes. Rules do not.** Of thirteen recurring defect classes in my
-build process, the only two that stopped were stopped by an automated check. I build the
-detector first.
-
-**Replace the proxy with the act.** `git check-ignore -v` exits 0 even for a file a negated
-rule keeps; `git add --dry-run` is the operation itself:
-
-```console
-$ git check-ignore -v keep.log; echo "exit $?"
-.gitignore:2:!keep.log	keep.log
-exit 0
-$ git add --dry-run keep.log
-add 'keep.log'
-```
-
-**Audit by computation, not by eye.** I checked a design system against WCAG AA by computing
-every contrast ratio instead of trusting the documented ones. One token passed by 0.0008;
-another failed outright and was unused, so I deleted it.
-
-**Measure before you claim.** "It builds" means it ran just now and exited 0. Reading is a
-hypothesis, running is a finding, and I say which one I have.
-
-### Working with agents
-
-My day-to-day development runs through roughly thirty specialised Claude Code agents:
-builders, QA, composition review, release. The agents were the easy part. The work was
-building the instruments that keep them honest: detection for two agents about to write the
-same file, for gates that cannot fail, and for records claiming more certainty than they have.
+The library read every field from 193 to 12,480 bytes long with a length 12,242 too low. [@RaymondSeven reported the bug and suggested the fix](https://github.com/XRPLF/xrpl4j/issues/805); [my change](https://github.com/XRPLF/xrpl4j/pull/858) is that one line in `BinaryParser`: reading now starts from the same offset that writing already used. @sappenin wrote most of the tests, then [checked the result](https://github.com/XRPLF/xrpl4j/pull/858#issuecomment-6585589308) against the specification and the XRP Ledger server: 34 of 34 pass, and 15 of them fail on the old code. Released in [v7.0.0](https://github.com/XRPLF/xrpl4j/releases/tag/v7.0.0) on 2026-12-17.
 
 </details>
+
+<details>
+<summary><b>Xahau</b>: reward times could differ</summary>
+
+When an account claims a reward, each server stores a time from the last ledger it has validated itself, so two servers could write different values. [@rippleitinnz found this by reading the code and proposed the fix](https://github.com/Xahau/xahaud/issues/870). [My change takes the time from the ledger being built](https://github.com/Xahau/xahaud/pull/927), which is the same for every server; it sits behind an amendment, and the old path is kept and tested. All 1,042 checks in the reward suite passed on my machine, and putting the old test times back made 18 fail. Merged on 2026-12-27, not released yet, and off until validators vote for it.
+
+</details>
+
+<details>
+<summary><b>OrcaSlicer</b>: painted models, wrong size</summary>
+
+A model painted all over in one filament still counted the filament underneath, which never prints; when the two shrink by different amounts, [size correction switched off, as @ergonomicmike-2 reported](https://github.com/OrcaSlicer/OrcaSlicer/issues/17906). @raistlin7447 pointed to a check that could be reused, from a fix by @gazi-faysal-jubayer; [I moved it into a shared function](https://github.com/OrcaSlicer/OrcaSlicer/pull/18065) and used it for shrinkage too. In the new test, a 20 mm cube came out at 20.00 mm without the fix, where 22.22 mm was needed to make up for the shrinkage. Released in [v2.5.4](https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.5.4), downloaded about 406,000 times by 2026-12-29.
+
+</details>
+
+<details>
+<summary><b>OpenCTI</b>: warnings counted as failures</summary>
+
+A scheduled import that only skipped a few items was logged as an error and counted as failed, so healthy runs looked broken in monitoring ([reported by @Powlinett](https://github.com/OpenCTI-Platform/opencti/issues/21191)). [The Python client now checks how serious the collected errors are](https://github.com/OpenCTI-Platform/opencti/pull/21331): warnings alone are logged as a warning, still reported, and no longer raise the failure count. Of six new test cases, five fail on the old code. Released in [7.261224.0](https://github.com/OpenCTI-Platform/opencti/releases/tag/7.261224.0) on 2026-12-24, the day after the merge.
+
+</details>
+
+<details>
+<summary><b>Cboard</b>: two loaders, one weaker</summary>
+
+Two screens loaded a person's boards through separate code, and one copy had no guard against late answers and no fallback when the server fails. [@RodriSanchez1 described this and proposed sharing the stronger one](https://github.com/cboard-org/cboard/issues/2447); [both screens now do](https://github.com/cboard-org/cboard/pull/2734), so a person's own saved boards still appear if the server is down. Six new tests, four of which fail on the old code; I did not try it by hand. Merged on 2026-12-23 and not released yet.
+
+</details>
+
+### Where this is going
+
+<code>STATED</code> <sub>2026-12-29</sub>
+
+The 200 merges are a milestone. The aim is to know a few codebases well, review other people's changes, and earn enough trust to help maintain one. I hold no maintainer role today; 10 issues in 4 projects [have been assigned to me](https://github.com/search?q=is%3Aissue+is%3Apublic+assignee%3AFawwazLawal+-user%3AFawwazLawal&type=issues). On Hugging Face: one [merged documentation fix on a Mistral model page](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602/discussions/52).
 
 ---
 
@@ -94,10 +79,10 @@ same file, for gates that cannot fail, and for records claiming more certainty t
 
 <code>GENERATED</code> <sub>rebuilt daily from GitHub's API ·</sub> <code>PUBLIC</code> <sub>each row opens the pull request or issue and its history so far</sub>
 
-**I send fixes upstream, most often to the XRP Ledger and Xahau: their servers, the Java and
-Python client libraries, the XRPL Explorer and the docs. Beyond that: security tooling (OpenCTI,
-MISP, Coraza), impeccable (the design tool I use most), OrcaSlicer, the cboard AAC app, XcodeGen, Meshtastic's web client,
-and Go's `go test` help text.** Open means open: the state column
+**Most of this is for the XRP Ledger and Xahau: merged in the Java library, Xahau's server and Ripple's
+open-source site; open in the XRP Ledger's servers, Python library, explorer, standards and docs. Beyond that, work has
+merged in OpenCTI, OrcaSlicer, Impeccable and Cboard, and is open in MISP, Go, Core Lightning, Falco's
+charts, BambuStudio and Anthropic's skills.** Open means open: the state column
 comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the maintainers to act on.
 
 <!-- UPSTREAM:START -->
@@ -128,7 +113,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 | `MERGED` | [fix(ui): align info icon tooltips in user creation form (#19017)](https://github.com/OpenCTI-Platform/opencti/pull/19108)<br><sub>OpenCTI-Platform/opencti #19108 · opened 2026-10-19 · merged 2026-11-04</sub> |
 | `MERGED` | [fix(ui): fix SMTP configuration margin and empty value display (#18931)](https://github.com/OpenCTI-Platform/opencti/pull/19110)<br><sub>OpenCTI-Platform/opencti #19110 · opened 2026-10-20 · merged 2026-10-23</sub> |
 | `MERGED` | [Add Arabic-script specifics to hardening reference (#1009)](https://github.com/pbakaus/impeccable/pull/1084)<br><sub>pbakaus/impeccable #1084 · opened 2026-10-19 · merged 2026-10-21</sub> |
-| `OPEN` | [pyln-testing: read flags and length separately in GossipStore](https://github.com/ElementsProject/lightning/pull/9881)<br><sub>ElementsProject/lightning #9881 · opened 2026-12-28</sub> |
+| `OPEN` | [fix: Keep ledger fields in \`ledger\_entry\` error responses](https://github.com/XRPLF/clio/pull/3353)<br><sub>XRPLF/clio #3353 · opened 2026-12-23</sub> |
 
 </details>
 
@@ -137,6 +122,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 | State | Pull request |
 |---|---|
+| `OPEN` | [pyln-testing: read flags and length separately in GossipStore](https://github.com/ElementsProject/lightning/pull/9881)<br><sub>ElementsProject/lightning #9881 · opened 2026-12-28</sub> |
 | `OPEN` | [fix: remove misleading getDefaultRipple() from TrustLine and account\_lines](https://github.com/Xahau/xahaud/pull/926)<br><sub>Xahau/xahaud #926 · opened 2026-10-27</sub> |
 | `OPEN` | [feat(falco-talon)!: set a restricted container securityContext by default](https://github.com/falcosecurity/charts/pull/1107)<br><sub>falcosecurity/charts #1107 · opened 2026-12-28</sub> |
 | `OPEN` | [fix: reset UNLReport ActiveValidators when the first report is VL-only](https://github.com/Xahau/xahaud/pull/928)<br><sub>Xahau/xahaud #928 · opened 2026-10-28</sub> |
@@ -146,7 +132,6 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 | `OPEN` | [Wait for validation in two JavaScript code samples](https://github.com/XRPLF/xrpl-dev-portal/pull/4204)<br><sub>XRPLF/xrpl-dev-portal #4204 · opened 2026-12-28</sub> |
 | `OPEN` | [fix: Always report the clawback and disallow-incoming flags in \`account\_info\`](https://github.com/XRPLF/clio/pull/3370)<br><sub>XRPLF/clio #3370 · opened 2026-12-28</sub> |
 | `OPEN` | [feat: add EcDsaSignature.canonicalize for high-S signatures](https://github.com/XRPLF/xrpl4j/pull/958)<br><sub>XRPLF/xrpl4j #958 · opened 2026-12-26</sub> |
-| `OPEN` | [fix(backend): restore a deleted entity that has a workflow or is in a PIR (#21164)](https://github.com/OpenCTI-Platform/opencti/pull/21423)<br><sub>OpenCTI-Platform/opencti #21423 · opened 2026-12-26</sub> |
 
 </details>
 
@@ -155,8 +140,8 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 | State | Pull request |
 |---|---|
+| `OPEN` | [fix(backend): restore a deleted entity that has a workflow or is in a PIR (#21164)](https://github.com/OpenCTI-Platform/opencti/pull/21423)<br><sub>OpenCTI-Platform/opencti #21423 · opened 2026-12-26</sub> |
 | `OPEN` | [feat: add amount, destination and expiration to NfTokenMint](https://github.com/XRPLF/xrpl4j/pull/957)<br><sub>XRPLF/xrpl4j #957 · opened 2026-12-26</sub> |
-| `OPEN` | [fix: Keep ledger fields in \`ledger\_entry\` error responses](https://github.com/XRPLF/clio/pull/3353)<br><sub>XRPLF/clio #3353 · opened 2026-12-23</sub> |
 | `OPEN` | [fix(frontend): keep tooltips closed when focus returns to their trigger (#18929)](https://github.com/OpenCTI-Platform/opencti/pull/21350)<br><sub>OpenCTI-Platform/opencti #21350 · opened 2026-12-23</sub> |
 | `OPEN` | [fix!: validate MpTokenMetadata length and hex encoding through Metadata](https://github.com/XRPLF/xrpl4j/pull/956)<br><sub>XRPLF/xrpl4j #956 · opened 2026-12-23</sub> |
 | `OPEN` | [refactor: move the math helpers from FeeUtils to MathUtils](https://github.com/XRPLF/xrpl4j/pull/955)<br><sub>XRPLF/xrpl4j #955 · opened 2026-12-23</sub> |
@@ -233,7 +218,8 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 - **OpenCTI** · [Fix SMTP configuration margin and empty value display](https://github.com/OpenCTI-Platform/opencti/pull/19110). Merged: an empty setting shows the platform's plain dash instead of a dash in a chip.
 - **OpenCTI** · [Align info icon tooltips in user creation form](https://github.com/OpenCTI-Platform/opencti/pull/19108). Merged: on the user creation form the info icons now sit level with their labels, 4px from the text; on the Confidences tab the icon now sits level with its label; in the user sidebar the icons, which sat flush against their text, are now 4px from it.
 - **OpenCTI** · [Align info icons in CSV and JSON mapper forms](https://github.com/OpenCTI-Platform/opencti/pull/19663). Merged: seven misplaced icons and gaps across the CSV and JSON mapper forms are fixed: each info icon lines up with the label or field it explains, the CSV separator options get room below their label, and each JSON attribute's settings icon is level with its JSON Path input.
-- **OpenCTI** · [fix(backend): iterate not-yet-handled relationships when restoring a cluster](https://github.com/OpenCTI-Platform/opencti/pull/20988). Merged: restoring a deleted group of linked objects from the trash now brings all of it back; when one relationship pointed at another that came back later, the restore used to stop with a false `cycle detected` error.
+- **OpenCTI** · [fix(backend): iterate not-yet-handled relationships when restoring a cluster](https://github.com/OpenCTI-Platform/opencti/pull/20988). Merged: restoring a deleted group of linked objects from the trash now brings all of it back; when one relationship pointed at another that came back later, the restore used to stop with a false `cycle detected` error. The fix is @YAMRAJ13y's, carried over from an earlier pull request; the regression test and the review changes are mine.
+- **OpenCTI** · [fix(client-python): log a scheduled run that raised only warnings as a warning](https://github.com/OpenCTI-Platform/opencti/pull/21331). Merged: a scheduled connector run that collected only warnings is logged as a warning and stays out of the error count; one real error in the group still counts the run as failed.
 - **xrpl4j** · [Correct 2-byte variable-length decode formula in BinaryParser](https://github.com/XRPLF/xrpl4j/pull/858). Merged: the Java library's binary codec now decodes field lengths of 193 to 12,480 bytes correctly, which it had been reading 12,242 too low.
 - **xrpl4j** · [fix: fail fast on truncated input in BinaryParser.read(int)](https://github.com/XRPLF/xrpl4j/pull/881). Merged: a field that claims more bytes than the input holds now fails with one error naming the shortfall, and an empty blob decodes instead of throwing.
 - **xrpl4j** · [fix!: throw IllegalArgumentException for reserved VL first byte and encode overflow](https://github.com/XRPLF/xrpl4j/pull/882). Merged: a reserved length byte and a value too long to encode used to throw a JVM `Error` that slipped past the codec's own error handling; both are now exceptions that the usual `catch (Exception e)` handles.
@@ -241,15 +227,89 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 - **xrpl4j** · [fix: map ParentBatchID and DeliveredAmount in TransactionMetadata](https://github.com/XRPLF/xrpl4j/pull/947). Merged: transaction metadata keeps two fields it used to drop on reading: `ParentBatchID`, which links an inner Batch transaction to its outer one, and the metadata's own `DeliveredAmount`.
 - **xrpl4j** · [feat: add Payment.deliverMax() for the DeliverMax field](https://github.com/XRPLF/xrpl4j/pull/948). Merged: a Payment read from xrpld exposes `DeliverMax`, the API v2 name for its amount, through `deliverMax()` instead of leaving it among unknown fields.
 - **xrpl4j** · [fix: accept a hex issuer next to mpt_issuance_id in HopType](https://github.com/XRPLF/xrpl4j/pull/949). Merged: an MPT path step whose issuer is written as a hex account id now encodes, where the issuer check used to reject it before comparing anything; a mismatched issuer is still refused.
-- **OrcaSlicer** · [Stop macOS text replacement rewriting multiline settings fields](https://github.com/OrcaSlicer/OrcaSlicer/pull/17976). Merged: on a Mac with a system text replacement such as `<=` to `≤`, showing a multiline settings field no longer rewrites its text, so stock start G-code that uses `<=` still slices.
+- **xahaud** · [fix: use deterministic parentCloseTime for ClaimReward sfRewardTime](https://github.com/Xahau/xahaud/pull/927). Merged: behind the `fixClaimRewardTime` amendment, a reward claim stores the parent close time of the ledger being built, not of each server's own last validated ledger; until validators vote the amendment in, nothing changes.
+- **OrcaSlicer** · [Stop macOS text replacement rewriting multiline settings fields](https://github.com/OrcaSlicer/OrcaSlicer/pull/17976). Merged: on a Mac with a system text replacement such as `<=` to `≤`, showing a multiline settings field no longer rewrites its text, so stock start G-code that uses `<=` still slices. Release v2.5.4 replaced this code with a broader fix by @raistlin7447 that covers more fields.
 - **OrcaSlicer** · [fix: use filament shrinkage on models painted all over with one filament](https://github.com/OrcaSlicer/OrcaSlicer/pull/18065). Merged: shrinkage compensation stays on for a model painted all over in one filament, because the base filament that never prints is no longer counted, and its different shrink value no longer switches compensation off.
+- **cboard** · [refactor: share useBoardsFetcher with LoadBoardEditor](https://github.com/cboard-org/cboard/pull/2734). Merged: the load-board dialog uses the same loader as the communicator dialog, so late answers no longer replace newer ones, and local boards are listed when the server fails.
 - **opensource.ripple.com** · [Fix broken links in XLS-85 and XLS-82 feature pages](https://github.com/ripple/opensource.ripple.com/pull/242). Merged: two feature-page links reach live pages: token escrow points at its published spec, and the MPT DEX documentation card at xrpl.org in place of a preview build.
 
 </details>
 
 <!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2026-12-29 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 19 merged · 34 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<sub><code>GENERATED</code> 2026-12-30 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 19 merged · 34 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
 <!-- UPSTREAM_CAPTION:END -->
+
+---
+
+### 01 · HelloGitty: the public tool behind the log
+
+<code>PUBLIC</code> **[FawwazLawal/hellogitty](https://github.com/FawwazLawal/hellogitty)**<br>
+<sub>Go · SQLite · <a href="https://github.com/FawwazLawal/hellogitty/blob/main/LICENSE">Business Source License 1.1</a>, free for non-commercial use · <a href="https://github.com/FawwazLawal/hellogitty/releases/latest">v0.2.0 (47)</a>, tag <code>v0.2.47</code>, released 2026-12-14</sub>
+
+**HelloGitty is a local dashboard for open-source work: every pull request and issue you have
+out on GitHub, sorted by whose move it is, beside the health of the projects you follow.** I
+built it to run the work in the ops log, and it's the one project of mine here that you can
+install and check for yourself. It refreshes your own work every 5 minutes and the projects you follow every hour, keeps it all in SQLite, and serves a self-contained page on `localhost`: no build
+step, no CDN, and it works offline.
+
+<img src="./assets/work/hellogitty-split.webp" width="100%" alt="HelloGitty on localhost, split on a diagonal: dark mode on the left, light mode on the right, each half labelled on a tab above it. Counts from 2026-11-10. The top tiles read 9 needs you, 18 open pull requests, 84 repositories and 4,209 API calls left this hour. The pipeline panel counts 26 opened, 18 open, 5 merged and 3 closed, a 62 percent merge rate. Your work lists 9 items that need you; the four in view are your move: two xrpl-py pull requests whose branches are behind main, a Meshtastic web pull request failing its Vercel check, and a rippled pull request behind develop. The tracked repositories table shows corazawaf/coraza, golang/go, hapifhir/hapi-fhir, lakehq/sail, meshery/meshery, MISP/MISP and OpenCTI-Platform/opencti, all passing the gate. Conversations reads: no conversations need you right now.">
+<p align="center"><sub><i>My own instance, a dev build labelled v0.2.0 (41), in both of its themes. Captured 2026-11-10, so its counts are older than the log above.</i></sub></p>
+
+```sh
+go install github.com/FawwazLawal/hellogitty/cmd/hellogitty@latest
+```
+
+**Status:** public; needs Go 1.26+ and a GitHub token ([quick start](https://github.com/FawwazLawal/hellogitty#quick-start)).
+Proven: it runs, and its tests run before every tagged release ([workflow](https://github.com/FawwazLawal/hellogitty/blob/main/.github/workflows/release.yml)).
+Not yet shown: anyone using it but me.
+
+**Also:** [HelloGitty for Chrome](https://github.com/FawwazLawal/Hello_Gitty_Ext), the same board as a Chrome extension, its classifier compiled to
+WebAssembly from HelloGitty's own code. Builds from source; not yet on the Chrome Web Store.
+
+---
+
+### 02 · Systems: how I work
+
+<code>STATED</code> <sub>from my own build notes ·</sub> <code>PUBLIC</code> <sub>one pull request and one command you can run</sub>
+
+<details>
+<summary><b>Open: five habits, with one public trace</b></summary>
+
+**A check that cannot go red is not a check.** A mutation test of mine passed a test that
+never ran against the mutant: `go test` without `-count=1` can replay a cached result. I now
+watch a check fail against the broken state before I trust it to pass.
+[My Go pull request](https://github.com/golang/go/pull/82377) is the public trace.
+
+**Detectors stop defect classes. Rules do not.** Of thirteen recurring defect classes in my
+build process, the only two that stopped were stopped by an automated check. I build the
+detector first.
+
+**Replace the proxy with the act.** `git check-ignore -v` exits 0 even for a file a negated
+rule keeps; `git add --dry-run` is the operation itself:
+
+```console
+$ git check-ignore -v keep.log; echo "exit $?"
+.gitignore:2:!keep.log	keep.log
+exit 0
+$ git add --dry-run keep.log
+add 'keep.log'
+```
+
+**Audit by computation, not by eye.** I checked a design system against WCAG AA by computing
+every contrast ratio instead of trusting the documented ones. One token passed by 0.0008;
+another failed outright and was unused, so I deleted it.
+
+**Measure before you claim.** "It builds" means it ran just now and exited 0. Reading is a
+hypothesis, running is a finding, and I say which one I have.
+
+### Working with agents
+
+My day-to-day development runs through roughly thirty specialised Claude Code agents:
+builders, QA, composition review, release. The agents were the easy part. The work was
+building the instruments that keep them honest: detection for two agents about to write the
+same file, for gates that cannot fail, and for records claiming more certainty than they have.
+
+</details>
 
 ---
 
@@ -260,11 +320,13 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 <details>
 <summary><b>Open: languages, platforms, delivery, background</b></summary>
 
+- **What I build:** software that runs hardware: field operations, drones, and engineering tools
 - **Languages:** Go · Swift · Python · Kotlin
 - **Apple:** SwiftUI · Xcode
 - **Delivery:** Docker · GitHub Actions
-- **XRP Ledger and Xahau projects I contribute to:** xrpld (formerly rippled) · xahaud · xrpl4j · xrpl-py · XRPL Explorer (server, client library, explorer and documentation fixes)
-- **Security tools I contribute to:** OpenCTI · MISP · Coraza (interface, API and documentation fixes)
+- **XRP Ledger and Xahau, merged:** xrpl4j · xahaud · Ripple's open-source site
+- **XRP Ledger, open:** xrpld (formerly rippled) · clio · xrpl-py · XRPL Explorer · rpc-spec · XRPL-Standards · the docs portal
+- **Security tools:** OpenCTI (merged) · MISP and Falco's charts (open)
 - **Background:** B.S. Cybersecurity · B.S. Electrical Engineering (in progress)
 - **Certifications:** Security+ · CySA+ · PenTest+ · Associate of ISC2
 
@@ -272,7 +334,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 
 Everything that moves or updates comes from a script in [gen/](./gen); only the source
 footage, three Google Flow clips, is not committed. The [daily workflow](./.github/workflows/stats.yml)
-refreshes the numbers and the ops log.
+refreshes the merged count and the ops log.
 
 ```mermaid
 flowchart TD
@@ -281,8 +343,8 @@ flowchart TD
   T --> B["The film"]
   S["App captures"] --> W["gen/work_shots.py<br/>framing, location blur"]
   W --> P["Screenshots"]
-  G["GitHub's API"] --> C["gen/stats_cards.py<br/>daily at 06:17 UTC"]
-  C --> L["Ops log"]
+  G["GitHub's API"] --> C["gen/stats_cards.py<br/>once a day"]
+  C --> L["Ops log and merged count"]
 ```
 
 </details>

@@ -7,6 +7,7 @@ Reads public data only through the GitHub GraphQL API and writes:
                                   not own, merged and open, as plain text with links
     README.md                     the ledger's dated caption between the UPSTREAM_CAPTION
                                   markers: merged, open and closed counted
+    README.md                     the dated merged count between the GLANCE markers
 
     GITHUB_TOKEN=... python3 gen/stats_cards.py
 
@@ -161,6 +162,7 @@ def md_escape(s):
 
 
 PAGE_SIZE = 10
+MERGE_GOAL = 200
 
 
 def ledger_md(prs, today, issues=()):
@@ -237,6 +239,17 @@ def ledger_caption(prs, today):
             f"Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>")
 
 
+def glance_line(prs, today):
+    merged = ledger_counts(prs)["merged"]
+    repos = [p["repository"]["nameWithOwner"].lower() for p in prs
+             if not practice(p["repository"]["nameWithOwner"]) and (p.get("merged") or gerrit_merged(p))]
+    projects = set(repos)
+    repeat = sum(1 for r in projects if repos.count(r) > 1)
+    goal = f"My goal is **{MERGE_GOAL}**." if merged < MERGE_GOAL else f"That reaches my goal of **{MERGE_GOAL}**."
+    return (f"<code>GENERATED</code> {today} · **{merged}** pull requests merged in **{len(projects)}** projects "
+            f"I don't own, more than one in **{repeat}** of them. {goal}")
+
+
 def field_note_warnings(prs, readme):
     m = re.search(r"<summary><b>Field notes.*?</details>", open(readme, encoding="utf-8").read(), re.S)
     if not m:
@@ -268,10 +281,12 @@ def main():
     today = dt.date.today().isoformat()
     wrote = write_block(readme, "UPSTREAM", ledger_md(prs, today, issues))
     write_block(readme, "UPSTREAM_CAPTION", ledger_caption(prs, today))
+    glance = write_block(readme, "GLANCE", glance_line(prs, today))
     for w in field_note_warnings(prs, readme):
         print(f"::warning title=Field notes::{w}")
     print(f"::notice title=Upstream ledger::{len(prs)} pull requests found, {sum(ledger_counts(prs).values())} listed"
-          f"{'' if wrote else ' (README has no UPSTREAM markers)'}")
+          f"{'' if wrote else ' (README has no UPSTREAM markers)'}"
+          f"{'' if glance else ' (README has no GLANCE markers)'}")
 
 
 if __name__ == "__main__":
