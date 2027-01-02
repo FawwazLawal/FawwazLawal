@@ -6,7 +6,7 @@ The GLANCE, UPSTREAM and UPSTREAM_CAPTION blocks are rewritten daily by gen/stat
 **I fix correctness and reliability bugs in open-source software, from threat intelligence and ledger infrastructure to 3D printing and assistive communication.**
 
 <!-- GLANCE:START -->
-<code>GENERATED</code> 2027-01-01 · **19** pull requests merged in **7** projects I don't own, more than one in **4** of them. My goal is **200**.
+<code>GENERATED</code> 2027-01-02 · **19** pull requests merged in **7** projects I don't own, more than one in **4** of them. My goal is **200**.
 <!-- GLANCE:END -->
 
 <code>STATED</code> <sub>my North Star</sub>
@@ -238,7 +238,7 @@ comes from GitHub, not from me. A `REPORTED` row is an issue I opened for the ma
 </details>
 
 <!-- UPSTREAM_CAPTION:START -->
-<sub><code>GENERATED</code> 2027-01-01 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 19 merged · 34 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
+<sub><code>GENERATED</code> 2027-01-02 from GitHub's API by <a href="./gen/stats_cards.py">gen/stats_cards.py</a>: 19 merged · 34 open · 9 closed without merging. Practice repositories are left out. Go merges through Gerrit, so a Go pull request counts as merged when Gerrit's bot says so. If a daily run fails, this date stops moving.</sub>
 <!-- UPSTREAM_CAPTION:END -->
 
 ---
